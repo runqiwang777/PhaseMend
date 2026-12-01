@@ -21,6 +21,8 @@ def digest(path):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--cache-dir', type=Path, default=ROOT / '.runtime/downloads')
+    p.add_argument('--sdk-dir', type=Path, default=Path.home() / '.cache/phasemend-sdk',
+                   help='Extraction target; use the WSL Linux filesystem because /mnt drives may not support symlinks.')
     p.add_argument('--plan', action='store_true', help='只打印大小，不下载')
     a = p.parse_args()
     packages = json.loads((ROOT / 'tools/sdk_packages.json').read_text())
@@ -29,10 +31,14 @@ def main():
     print(f'NVIDIA 下载约 {total / 1024**3:.2f} GiB；解压约 {unpacked / 1024**3:.2f} GiB。', flush=True)
     if a.plan:
         return
-    if shutil.disk_usage(ROOT).free < total + unpacked + 1024**3:
-        raise SystemExit('磁盘空间不足以下载并解压 SDK。')
+    sdk_dir = a.sdk_dir.expanduser()
+    sdk_dir.mkdir(parents=True, exist_ok=True)
+    if shutil.disk_usage(a.cache_dir.parent).free < total + 1024**3:
+        raise SystemExit('下载缓存磁盘空间不足。')
+    if shutil.disk_usage(sdk_dir).free < unpacked + 1024**3:
+        raise SystemExit('SDK 解压目标磁盘空间不足。')
     a.cache_dir.mkdir(parents=True, exist_ok=True)
-    staging = ROOT / '.runtime/local-sdk/staging'
+    staging = sdk_dir / 'staging'
     staging.mkdir(parents=True, exist_ok=True)
     for entry in packages:
         path = a.cache_dir / Path(entry['Filename']).name
@@ -50,7 +56,7 @@ def main():
             partial.replace(path)
         print('已校验：', entry['Package'], flush=True)
         subprocess.run(['dpkg-deb', '-x', str(path), str(staging)], check=True)
-    trt = ROOT / '.runtime/local-sdk/TensorRT-10.13.0.35'
+    trt = sdk_dir / 'TensorRT-10.13.0.35'
     trt.mkdir(parents=True, exist_ok=True)
     for name, target in [('include', staging / 'usr/include/x86_64-linux-gnu'),
                          ('lib', staging / 'usr/lib/x86_64-linux-gnu')]:
