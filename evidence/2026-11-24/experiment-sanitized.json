@@ -80,7 +80,7 @@
       "root": 0.1,
       "feet": 0.1
     },
-    "preflight_directory": "/mnt/d/Github/PhaseMend/workspace/wholebody_pose_retarget_root010_lower010_f010_t010_aL120_R100_slow9_col5mm_w1000_foot3mm_descfix_dirw2_rootslack050_quatfix",
+    "preflight_directory": "<repo-root>/workspace/wholebody_pose_retarget_root010_lower010_f010_t010_aL120_R100_slow9_col5mm_w1000_foot3mm_descfix_dirw2_rootslack050_quatfix",
     "overlay_gain": 1.0,
     "controller_mode": "human_reference",
     "method": "wholebody joint-pose retarget with stance anchors and swing-foot targets"
