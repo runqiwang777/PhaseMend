@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G1 实时接管实验</title>
+<style>
+:root{font:16px/1.6 system-ui,sans-serif;color:#e5eaf3;background:#111722}body{max-width:1080px;margin:32px auto;padding:0 22px}h1{font-size:28px;margin-bottom:5px}p{color:#aebbd0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.card{background:#1b2534;border:1px solid #30415a;border-radius:14px;padding:22px;margin-top:20px}button,select{padding:10px 14px;border-radius:8px;border:1px solid #50617a;background:#26374f;color:white;font:inherit;margin:5px 3px 5px 0}button{cursor:pointer}button:hover{background:#37577c}.main{background:#285eac}.stop{background:#963e47}label{display:block;margin-top:14px}input{width:100%;accent-color:#72a9ff}canvas{width:100%;height:190px;background:#111b29;border-radius:8px}pre{white-space:pre-wrap;font-size:13px}#status{font-weight:600;color:#83ceff}.metric{font-variant-numeric:tabular-nums}small{color:#b7c4d6}#error{color:#ff9b9b;min-height:24px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+<style>button:disabled{opacity:.45;cursor:default}input:disabled{opacity:.4}#guidance{font-weight:600;color:#e5eaf3}</style>
+<h1>G1 · 实时接管动作编辑</h1>
+<p>操作者输入 → 参考锚点与增量编辑 → 冻结的 SONIC → MuJoCo 物理仿真</p>
+<div class="card"><span id="status">连接中…</span><div id="metrics" class="metric"></div><div id="walking"></div><p id="guidance" aria-live="polite">等待仿真准备完成。</p><small>滑块是操作者输入；增量模式以每次接管时的滑块位置为零点，滑块值不是机器人的绝对关节目标。</small></div>
+<div class="grid"><section class="card"><h2>接管实验</h2>
+<label>方法 <select id="method"><option value="bounded">M2 · 平滑 + 速度/加速度限制</option><option value="smooth">M1 · 平滑增量接管</option><option value="incremental">M0 · 直接增量接管</option><option value="absolute">直接绝对跟随（语义对照）</option></select></label>
+<label>部位 <select id="group"><option value="left_arm">左臂</option><option value="right_arm">右臂</option><option value="arms">双臂</option><option value="waist">躯干</option><option value="upper_body">上半身</option><option value="full_body">全身（含双腿，会接管步态）</option></select></label>
+<button id="takeover" class="main" disabled onclick="cmd({action:'takeover',group:group.value,method:method.value})">开始接管，再拖动滑块</button><button id="release" disabled onclick="cmd({action:'release'})">释放，回到原动作</button><br>
+<button id="demo" disabled onclick="cmd({action:'demo',method:method.value})">播放8秒预录示例</button><button id="reset" disabled onclick="resetOperator()">重置操作者起点</button><button class="stop" onclick="cmd({action:'stop'})">停止本次仿真</button>
+<p>每次释放或示例结束后，需要再次点击“开始接管”。接管中可以连续来回拖动，无需每次重新接管。</p>
+<div id="sliders"></div><div id="error"></div>
+</section><section class="card"><h2>左肩俯仰角 / rad</h2><p id="shoulder" class="metric"></p><canvas id="chart" width="900" height="320"></canvas><small style="color:#7dafff">原参考</small>　<small style="color:#7de3b9">编辑参考</small>　<small style="color:#ffca7b">机器人实际关节</small><h2>最近状态</h2><pre id="details"></pre></section></div>
+<script>
+const group=document.getElementById('group'),method=document.getElementById('method');let q=Array(29).fill(0),history=[],busy=false,ready=false,pending=false,lastState=null;
+const controls=[[15,'左肩俯仰',-.6],[16,'左肩侧展',.1],[18,'左肘',.6],[22,'右肩俯仰',.4],[23,'右肩侧展',-.1],[25,'右肘',.6],[12,'腰部偏航',0],[13,'腰部侧倾',0],[14,'腰部俯仰',0]];
+const sliders=new Map();
+for(const [i,name,v]of controls){q[i]=v;let label=document.createElement('label');label.innerHTML=`${name} <span id="v${i}">${v.toFixed(2)}</span><input type="range" min="-1" max="1.4" step=".01" value="${v}">`;let input=label.querySelector('input');input.oninput=e=>{q[i]=+e.target.value;document.getElementById('v'+i).textContent=q[i].toFixed(2);if(lastState)renderState(lastState)};sliders.set(i,input);document.getElementById('sliders').append(label)}
+async function post(c){let r=await fetch('/api/command',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c)});let j=await r.json();if(!r.ok)throw new Error(j.error||'请求失败');return j}
+async function cmd(c){if(pending)return;pending=true;document.getElementById('error').textContent='';if(lastState)renderState(lastState);try{
+ if(c.action==='takeover')Object.assign(c,{q:q.slice(),joint_order:'mujoco',units:'rad'});
+ let j=await post(c);if(c.action==='stop')return;
+ let deadline=Date.now()+3000,applied=false;
+ while(Date.now()<deadline){await new Promise(r=>setTimeout(r,50));let s=await(await fetch('/api/state')).json();renderState(s);if(s.last_command?.id===j.command_id){if(!s.last_command.applied)throw new Error(s.last_command.error);applied=true;break}}
+ if(!applied)throw new Error('操作尚未确认，请查看当前接管状态');
+ }catch(e){document.getElementById('error').textContent=String(e.message||e)}finally{pending=false;if(lastState)renderState(lastState)}}
+async function sendOperator(){return post({action:'operator',q:q.slice(),joint_order:'mujoco',units:'rad'})}
+function resetOperator(){if(!lastState||lastState.editor_state!=='automatic'||lastState.input_mode==='demo')return;for(const [i,,v]of controls){q[i]=v;sliders.get(i).value=v;document.getElementById('v'+i).textContent=v.toFixed(2)}renderState(lastState)}
+setInterval(()=>{if(ready&&!busy&&lastState?.input_mode!=='demo'){busy=true;sendOperator().catch(e=>{document.getElementById('error').textContent=String(e.message||e)}).finally(()=>busy=false)}},100);
+function renderState(s){
+ lastState=s;ready=s.phase==='running';let playing=s.input_mode==='demo',state=s.editor_state||'automatic',selected=s.selected_joints||[];
+ let labels={automatic:'自动模式 · 尚未接管',active:'接管中 · 可以连续拖动',releasing:'释放中 · 正在回到原动作'};
+ document.getElementById('status').textContent=ready?(playing?`预录示例播放中 · ${Number(s.demo_remaining_s||0).toFixed(1)}秒后结束`:labels[state]):`仿真状态：${s.phase}`;
+ document.getElementById('status').style.color=ready&&state==='active'&&!playing?'#7de3b9':'#ffca7b';
+ document.getElementById('guidance').textContent=!ready?'等待仿真运行。':playing?'示例暂时接管输入，滑块已停用。示例结束后，点击“开始接管”再手动编辑。':state==='automatic'?'当前拖动滑块只设置操作者起始姿态，不会驱动机器人。请先点击“开始接管”，之后再拖动。':state==='releasing'?'正在释放，请等待回到自动模式后再接管。':selected.includes(15)?'左肩已接管，可连续来回拖动。增量以本次接管起点计算；无需重复点击接管。':'当前选中的部位不包含左肩，左肩滑块已停用；释放后可重新选择左臂。';
+ document.getElementById('walking').textContent=s.motion_mode==='cyclic'?`持续行走 · 第 ${s.gait_cycle||0} 轮步态 · 接管手臂时双腿继续原步态`:s.motion_mode==='once'?(s.clip_finished?'单段行走已结束，保持末帧':'单段行走播放中'):'站立参考（启动时加 --moving 可持续行走）';
+ if(s.motion_mode==='cyclic'&&state==='active'&&selected.some(i=>i<12))document.getElementById('guidance').textContent='当前接管包含双腿，原行走步态会被替换。要边走边改手臂，请释放后选择左臂或双臂。';
+ for(const id of ['takeover','demo','reset'])document.getElementById(id).disabled=!ready||playing||state!=='automatic'||pending;
+ document.getElementById('release').disabled=!ready||state!=='active'||pending;
+ group.disabled=method.disabled=!ready||playing||state!=='automatic'||pending;
+ for(const [i,input]of sliders)input.disabled=!ready||playing||state==='releasing'||pending||(state==='active'&&!selected.includes(i));
+ document.getElementById('metrics').textContent=`运行 ${Number(s.elapsed||0).toFixed(1)} s | 编辑计算 ${Number(s.edit_ms||0).toFixed(2)} ms | ${s.method||''}`;
+ let delta=state==='active'&&!playing&&s.operator_anchor_q?(q[15]-s.operator_anchor_q[15]).toFixed(2):'待接管';
+ document.getElementById('shoulder').textContent=`操作者变化：${delta}${delta==='待接管'?'':' rad'} | 编辑参考：${Number(s.edited_q?.[15]||0).toFixed(2)} rad | 实际关节：${Number(s.measured_q?.[15]||0).toFixed(2)} rad`;
+ document.getElementById('details').textContent=JSON.stringify({reference_frame:s.source_frame,group:s.group,base_height_m:s.base_height_m,tracking_rmse_rad:s.tracking_rmse_rad,error:s.error,log_directory:s.run},null,2);
+ if(s.error)document.getElementById('error').textContent=s.error;
+}
+function draw(){let c=document.getElementById('chart'),x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);x.strokeStyle='#29384c';for(let y=40;y<320;y+=60){x.beginPath();x.moveTo(0,y);x.lineTo(900,y);x.stroke()}for(let j=0;j<3;j++){x.strokeStyle=['#7dafff','#7de3b9','#ffca7b'][j];x.lineWidth=3;x.beginPath();history.forEach((p,i)=>{let a=i*900/Math.max(100,history.length-1),b=160-p[j]*95;i?x.lineTo(a,b):x.moveTo(a,b)});x.stroke()}}
+setInterval(async()=>{try{let s=await(await fetch('/api/state')).json();renderState(s);if(s.base_q&&s.edited_q&&s.measured_q){history.push([s.base_q[15],s.edited_q[15],s.measured_q[15]]);if(history.length>300)history.shift();draw()}}catch(e){ready=false;document.getElementById('status').textContent='仿真连接已结束';for(const input of sliders.values())input.disabled=true;for(const id of ['takeover','release','demo','reset'])document.getElementById(id).disabled=true}},200);
+</script></html>

@@ -1,0 +1,13 @@
+# Machine-local SDKs, downloaded vendor code and generated runtime configuration
+.runtime/
+takeover/vendor/
+takeover/runtime.json
+environment_report.json
+# Reference motion and run outputs may contain licensed or personal data
+human_motion/data/
+data/reference/
+workspace/
+outputs/
+*.engine
+*.npz
+*.bag
