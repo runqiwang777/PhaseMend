@@ -1,22 +1,22 @@
-# Reproduction guide
+# PhaseMend reproduction guide
 
-## Scope and status
+## Scope and current status
 
-The repository contains PhaseMend controller/adapter modules, exploratory replay entry points, pinned Python dependency lists, and SDK setup tools. The 2026-11-24 result is an **offline replay**: SONIC initializes the G1 simulation, then a separate contact-phase inverse-dynamics QP tracks prerecorded human motion. It is not live camera-to-robot tracking or proof of full human/robot pose alignment.
+This repository contains first-party controller/adapter code, offline replay entry points, Python lock files, and tools for acquiring the pinned SONIC source and NVIDIA SDK. The latest checked-in experiment is exploratory: SONIC initializes the G1 simulation and a separate contact-phase inverse-dynamics QP follows prerecorded motion. It is not live camera-to-robot tracking or proof of full human/robot alignment.
 
-The local package passed its 4,726-entry SHA256 manifest check and Python compileall. A clean-machine end-to-end GPU replay has **not** passed; external runtime and reference-data prerequisites are not all available in this repository. These checks do not establish a reproducible simulation.
+A clean end-to-end replay has **not** yet passed. The repository does not currently include the derived motion input (`joint_reference_candidate.npz`) or a complete, reviewed source-motion-to-reference preparation command. Do not treat the stage report as clean-machine reproduction evidence.
 
-## External components and licenses
+## External requirements and licenses
 
-Use Ubuntu 24.04 x86_64, a working NVIDIA driver/GPU, CUDA 12.9 runtime/development files, TensorRT 10.13.0.35, Git LFS, and Python 3.10.
-
-SONIC is pinned to upstream commit `b042411fae38ee4d1af9aac82a37a1f8d14d6dd0` in [NVlabs/GR00T-WholeBodyControl](https://github.com/NVlabs/GR00T-WholeBodyControl). The [pinned deployment guide](https://github.com/NVlabs/GR00T-WholeBodyControl/blob/b042411fae38ee4d1af9aac82a37a1f8d14d6dd0/docs/source/getting_started/installation_deploy.md) describes setup. Fetch SONIC model files through Git LFS and follow separate upstream code/model licenses. NVIDIA SDK packages are fetched from NVIDIA using hashes in `tools/sdk_packages.json`; SDK binaries are not stored here.
-
-The replay expects `human_motion/data/cmu13_30/human_skeleton_candidate.npz`. This binary and CMU ASF/AMC source files are not included. Obtain the motion source under its license and prepare the derived reference. The public tree still lacks a complete, license-reviewed ASF/AMC-to-reference preparation command, so a clean user cannot reproduce the reported trajectory from this repository alone.
+- Ubuntu 24.04 x86_64 with a supported NVIDIA driver/GPU.
+- CUDA 12.9 SDK components and TensorRT 10.13.0.35. The checked-in helper downloads packages from NVIDIA and verifies SHA256; it does not install the driver.
+- Python 3.10, CMake, C++ compiler, Git LFS, MuJoCo system libraries, and FFmpeg.
+- SONIC source is pinned to upstream commit `b042411fae38ee4d1af9aac82a37a1f8d14d6dd0` in [NVlabs/GR00T-WholeBodyControl](https://github.com/NVlabs/GR00T-WholeBodyControl). Model weights and upstream code remain under their upstream licenses. See `THIRD_PARTY_NOTICES.md`.
+- Obtain CMU motion source separately under its license and derive the reference file required by the replay. No raw motion archives or third-party SDK binaries are stored here.
 
 ## Setup
 
-From the repository root on Ubuntu 24.04:
+From the repository root in Ubuntu 24.04:
 
 ```bash
 sudo apt-get update
@@ -28,39 +28,54 @@ git -C takeover/vendor/sonic checkout b042411fae38ee4d1af9aac82a37a1f8d14d6dd0
 git -C takeover/vendor/sonic submodule update --init --recursive
 git -C takeover/vendor/sonic lfs pull
 
+python3.10 tools/verify_package.py
 python3.10 tools/setup_python.py sim --python "$(command -v python3.10)"
 python3.10 tools/fetch_sdk.py --plan
 python3.10 tools/fetch_sdk.py --sdk-dir "$HOME/.cache/phasemend-sdk"
 ```
 
-Use a Linux-filesystem SDK directory such as `$HOME/.cache/phasemend-sdk`: extracting Debian packages under a Windows-mounted WSL drive may fail because that filesystem does not support the SDK's Unix symlinks. The SDK tool prints package sizes and checks SHA256; it does not install or replace the host GPU driver. Accept NVIDIA terms and ensure sufficient free space.
+Keep the SDK extraction directory on a Linux filesystem, for example `$HOME/.cache/phasemend-sdk`; Windows-mounted WSL drives may not support the symlinks in the SDK packages. The Python environment defaults to `$HOME/.cache/phasemend/venvs/sim`. Pass that path to the setup tool explicitly if you need to keep virtual environments outside the checkout.
 
-Configure/build after the reference is in place:
+Acquire and prepare the derived reference before building/running. The exact preparation command is not yet in this repository; this is an outstanding reproducibility gap.
 
 ```bash
+SIM_PY="$HOME/.cache/phasemend/venvs/sim/bin/python"
 python3.10 tools/configure.py \
-  --python "$PWD/.runtime/.venv_sim/bin/python" \
+  --python "$SIM_PY" \
   --cuda-root "$HOME/.cache/phasemend-sdk/staging/usr/local/cuda-12.9" \
   --tensorrt-root "$HOME/.cache/phasemend-sdk/TensorRT-10.13.0.35"
 python3.10 tools/build_controller.py --jobs 2
-./takeover/run.sh doctor
+PHASEMEND_PYTHON="$SIM_PY" ./takeover/run.sh doctor
 ```
 
-Then run `experiments/run_wholebody_sonic_trial.py` with the exact arguments in the matching stage record. This entry point is simulation-only; do not use real-robot transport.
+## Offline replay entry point
+
+Once `data/reference/joint_reference_candidate.npz` and its companion `preflight.json` are prepared, run from the repository root:
+
+```bash
+export PHASEMEND_WORKSPACE="$PWD/workspace"
+export PHASEMEND_REFERENCE_DIR="$PWD/data/reference"
+export PHASEMEND_CONTACT_QP_GAIT=1
+export PHASEMEND_PYTHON="$HOME/.cache/phasemend/venvs/sim/bin/python"
+export PYTHONPATH="takeover:human_motion/scripts${PYTHONPATH:+:$PYTHONPATH}"
+export MUJOCO_GL=egl
+"$PHASEMEND_PYTHON" experiments/run_wholebody_sonic_trial.py \
+  0.10 9 0.70 0.15 0.02 human_reference 1.0 reproduction 1.0
+```
+
+This is simulation-only. It does not enable real-robot transport. Preserve the command, generated run folder, logs, metrics, and reference SHA256 for an actual reproduction report.
 
 ## Acceptance criteria
 
-1. Install on clean Ubuntu 24.04 and record OS, driver, CUDA, TensorRT and Python versions.
-2. Verify SONIC LFS assets and SDK hashes.
-3. Obtain/derive the reference and record source/license provenance and SHA256.
-4. Run initialization and replay; preserve command, logs, and metrics.
-5. Confirm duration and no timeout, target freeze, initialization failure, or safety abort; compare metrics with the stage report.
-6. Repeat from a second clean checkout.
+1. A clean Ubuntu 24.04 setup completes; record OS, driver, CUDA, TensorRT, and Python versions.
+2. SONIC LFS assets and SDK checksums verify; the controller builds and `doctor` passes.
+3. The motion-source provenance, preparation command, derived-reference checksum, and license are documented.
+4. The replay completes the expected duration without timeout, frozen target, initialization failure, or safety abort; output metrics are compared with the stage report.
+5. Repeat successfully from a second clean checkout.
 
-Until then, status is **reproduction procedure prepared, clean replay unverified**.
+Until all criteria pass, status is **setup scripts partially validated; end-to-end replay unverified**.
 
 ## Privacy
 
-The current `main` tree was scanned for workstation home paths, local account names, email patterns, and raw-run archives; none were found in the text-file scan. `.gitignore` excludes runtime configuration, vendor downloads, environment reports, reference arrays, and run outputs.
+Do not commit `takeover/runtime.json`, user environment reports, raw motion datasets, model binaries, or run outputs. `.gitignore` excludes machine-local configuration and generated data. The current `main` text tree has been searched for local account names, home-directory paths, and contact handles. Historical commits and references may still expose previous objects, and media Office metadata has not yet been comprehensively audited; history/cache cleanup remains open.
 
-Earlier commits and merged PRs may retain old Git objects and cached views. The cleanup commit removes them from the current tree, not historical references. Full history removal requires a rewrite and GitHub-side cache/ref cleanup; this remains incomplete.
