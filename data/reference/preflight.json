@@ -1,0 +1,4350 @@
+{
+  "status": "offline_kinematic_preflight_complete",
+  "claim_limit": "not a SONIC execution or dynamic stability result; foot targets use detected stance anchors and scaled swing trajectories",
+  "retarget_acceptance": {
+    "lower_segment_error_deg_max": 5.0,
+    "upper_segment_error_deg_max": 7.0,
+    "wrist_position_error_m_max": 0.025,
+    "foot_position_error_m_max": 0.003,
+    "foot_orientation_error_deg_max": 3.0000000000000004,
+    "self_collision_allowed": false,
+    "joint_limits_required": true
+  },
+  "mujoco_version": "3.3.7",
+  "source_npz": "data/human/human_skeleton_candidate.npz",
+  "wrist_task_weight_per_meter": 25.0,
+  "arm_direction_task_weight": 4.0,
+  "arm_posture_task_weight": 0.0,
+  "lower_direction_tolerance_deg": 5.0,
+  "lower_direction_optimization_target_deg": 4.0,
+  "foot_position_tolerance_m": 0.003,
+  "foot_orientation_tolerance_deg": 3.0000000000000004,
+  "torso_orientation_tolerance_deg": 3.0000000000000004,
+  "collision_task_weight": 1000.0,
+  "collision_clearance_m": 0.005,
+  "morphology_scale_robot_to_human_leg_length": 0.6693115452802636,
+  "morphology_scale_robot_to_human_arm_length": 0.563627076692246,
+  "robot_arm_lengths_m": [
+    0.3006634577862541,
+    0.2973916204878385
+  ],
+  "human_arm_lengths_m": [
+    0.5129371955555552,
+    0.5496119733333331
+  ],
+  "robot_leg_lengths_m": [
+    0.7799285108267481,
+    0.7810977309299902
+  ],
+  "human_leg_lengths_m": [
+    1.1655879377777774,
+    1.1666981999999997
+  ],
+  "source_times_s": [
+    9.25,
+    9.375,
+    9.5,
+    9.625,
+    9.75,
+    9.875,
+    10.0,
+    10.125,
+    10.25,
+    10.375,
+    10.5,
+    10.625,
+    10.75,
+    10.875,
+    11.0,
+    11.125,
+    11.25,
+    11.375,
+    11.5,
+    11.625,
+    11.75,
+    11.875,
+    12.0,
+    12.125,
+    12.25,
+    12.375,
+    12.5,
+    12.625,
+    12.75,
+    12.875,
+    13.0,
+    13.125,
+    13.25
+  ],
+  "source_playback_slowdown": 9.0,
+  "source_pelvis_drop_max_m": 0.6528539422222221,
+  "deepest_checkpoint_t_s": 13.0,
+  "deepest_source_pelvis_drop_m": 0.5619078311111112,
+  "requested_lower_body_motion_scale": 0.1,
+  "requested_feet_motion_scale": 0.1,
+  "requested_torso_motion_scale": 0.1,
+  "requested_root_motion_scale": 0.1,
+  "chosen_arm_motion_scale_left": 0.12,
+  "chosen_arm_motion_scale_right": 0.1,
+  "scan": [
+    {
+      "optimizer_success": false,
+      "optimizer_message": "lower: The maximum number of function evaluations is exceeded.; arms: `xtol` termination condition is satisfied.",
+      "optimizer_cost": 5.008318905308524,
+      "optimizer_optimality": 8.411272727718256,
+      "nfev": 514,
+      "lower_optimizer_nfev": 500,
+      "arm_optimizer_nfev": 14,
+      "max_leg_segment_error_deg": 3.8708022317722457,
+      "leg_segment_errors_deg": [
+        3.509789101464634,
+        1.5132495791134408,
+        0.49883860787108325,
+        3.8708022317722457,
+        1.9609494465602815,
+        0.8074280295824132
+      ],
+      "max_arm_segment_error_deg": 3.7845729171688323,
+      "arm_segment_errors_deg": [
+        0.9444582803320207,
+        0.6669086933642728,
+        2.299583895164896,
+        3.7845729171688323
+      ],
+      "torso_orientation_error_deg": 3.6114051636658416e-05,
+      "foot_position_error_m": [
+        0.00046519237238596767,
+        0.0005812575447119047
+      ],
+      "foot_orientation_error_deg": [
+        2.0030600316124056,
+        1.8539425786656754
+      ],
+      "hand_position_error_m": {
+        "left": 0.0022339614273793377,
+        "right": 0.011486320790142387
+      },
+      "root_target_nominal_xyz_m": [
+        -0.006968188480197951,
+        -0.0028035063821457854,
+        0.7626756036261921
+      ],
+      "root_correction_xyz_m": [
+        -0.01770785455135232,
+        0.005559948658062211,
+        0.021956513897717713
+      ],
+      "root_correction_norm_m": 0.028750124250736864,
+      "root_target_quat_xyzw": [
+        -0.0014991147672679833,
+        0.004582147534711922,
+        0.008731414572316206,
+        0.9999502582521048
+      ],
+      "root_target_xyz_m": [
+        -0.02467604303155027,
+        0.0027564422759164256,
+        0.7846321175239098
+      ],
+      "root_target_z_m": 0.7846321175239098,
+      "root_target_rpy_deg": [
+        -0.16720000015572736,
+        0.5265566574436803,
+        0.9998024484243441
+      ],
+      "max_joint_step_deg": 10.338170578578705,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "arm_motion_scale": 0.12,
+      "lower_body_motion_scale": 0.1,
+      "source_t": 13.0,
+      "pelvis_drop_source_m": 0.5619078311111112
+    }
+  ],
+  "chosen_part_motion_scales": {
+    "lower": 0.1,
+    "arms": 0.12,
+    "arms_left": 0.12,
+    "arms_right": 0.1,
+    "torso": 0.1,
+    "root": 0.1,
+    "feet": 0.1
+  },
+  "foot_contact_rule": "Gaussian-smoothed foot path; per-foot height <= 5th percentile + 2 cm and playback speed <= 0.015 m/s; close gaps shorter than 5 frames and discard contact intervals shorter than 5 frames; stance holds landed target, swing follows scaled source trajectory",
+  "foot_contact_fraction_left_right": [
+    0.58004158004158,
+    0.6777546777546778
+  ],
+  "double_support_fraction": 0.2577962577962578,
+  "trajectory_feasible_fraction": 1.0,
+  "trajectory_max_leg_segment_error_deg": 4.436716358931252,
+  "trajectory_max_arm_segment_error_deg": 6.86328964733087,
+  "trajectory_max_foot_position_error_m": 0.0026745152739231825,
+  "trajectory_max_foot_orientation_error_deg": 2.002505573593485,
+  "trajectory_max_self_collision_count": 0,
+  "root_slack_limit_m": 0.05,
+  "trajectory_max_root_correction_m": 0.03064529232688402,
+  "trajectory_max_joint_velocity_rad_s": 0.5324705320701753,
+  "trajectory_max_root_velocity_m_s": 0.006755675880094704,
+  "rows": [
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `gtol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 1.0130532501027463e-31,
+      "optimizer_optimality": 2.297353179182972e-14,
+      "nfev": 2,
+      "lower_optimizer_nfev": 1,
+      "arm_optimizer_nfev": 1,
+      "max_leg_segment_error_deg": 8.537736462515939e-07,
+      "leg_segment_errors_deg": [
+        8.537736462515939e-07,
+        0.0,
+        8.537736462515939e-07,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_arm_segment_error_deg": 8.537736462515939e-07,
+      "arm_segment_errors_deg": [
+        0.0,
+        0.0,
+        8.537736462515939e-07,
+        8.537736462515939e-07
+      ],
+      "torso_orientation_error_deg": 0.0,
+      "foot_position_error_m": [
+        0.0,
+        0.0
+      ],
+      "foot_orientation_error_deg": [
+        1.1931683062964029e-15,
+        6.323331740741719e-16
+      ],
+      "hand_position_error_m": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "root_target_nominal_xyz_m": [
+        0.0,
+        0.0,
+        0.8
+      ],
+      "root_correction_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "root_correction_norm_m": 0.0,
+      "root_target_quat_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "root_target_xyz_m": [
+        0.0,
+        0.0,
+        0.8
+      ],
+      "root_target_z_m": 0.8,
+      "root_target_rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_joint_step_deg": 0.0,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.14464671060210554,
+        0.03949379615731423,
+        0.13965556018766345,
+        0.5278076485432452,
+        -0.34659700066442384,
+        0.025424077638408125,
+        -0.1341705085381492,
+        -0.09663798065302481,
+        -0.2761787214041615,
+        0.5527141688299184,
+        -0.4136881793985774,
+        0.04492567058586963,
+        -0.064733,
+        0.003075,
+        0.163664,
+        -0.24446099999999998,
+        0.261398,
+        -0.72018,
+        1.164596,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.334835,
+        -0.155024,
+        0.523527,
+        1.376074,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 9.25,
+      "source_index": 1110,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.0747841494812263,
+      "optimizer_optimality": 2.0953480873509407,
+      "nfev": 213,
+      "lower_optimizer_nfev": 211,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.2960959816870171,
+      "leg_segment_errors_deg": [
+        0.2960959816870171,
+        0.20822612499834847,
+        0.08925341613429909,
+        0.18010315231977386,
+        0.1976534279500298,
+        0.08073403251202903
+      ],
+      "max_arm_segment_error_deg": 1.175567031431005,
+      "arm_segment_errors_deg": [
+        0.8817366518383662,
+        0.5750852725409472,
+        1.175567031431005,
+        0.7788211566459102
+      ],
+      "torso_orientation_error_deg": 2.904817225376396e-06,
+      "foot_position_error_m": [
+        0.00031393010536883483,
+        0.0002500817347150692
+      ],
+      "foot_orientation_error_deg": [
+        0.16378684557612896,
+        0.07391380699266409
+      ],
+      "hand_position_error_m": {
+        "left": 0.007644291571055089,
+        "right": 0.005836329844931662
+      },
+      "root_target_nominal_xyz_m": [
+        0.00038706019816133044,
+        -0.003981329614077882,
+        0.7999734224695664
+      ],
+      "root_correction_xyz_m": [
+        -0.0004042992930480362,
+        -0.00012062856268084747,
+        -0.0008247401780280455
+      ],
+      "root_correction_norm_m": 0.0009263938308016311,
+      "root_target_quat_xyzw": [
+        -0.0008580918703929691,
+        -0.00040620975619013106,
+        -0.002313709098860522,
+        0.999996872706201
+      ],
+      "root_target_xyz_m": [
+        -1.7239094886705754e-05,
+        -0.004101958176758729,
+        0.7991486822915383
+      ],
+      "root_target_z_m": 0.7991486822915383,
+      "root_target_rpy_deg": [
+        -0.09822215953524852,
+        -0.046775576092297516,
+        -0.26509179511119585
+      ],
+      "max_joint_step_deg": 34.321853478044694,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.15715982395252942,
+        0.05293103180173577,
+        0.14048325127003666,
+        0.5553186181462065,
+        -0.3281098057746675,
+        0.02102090679684763,
+        -0.1355833968108571,
+        -0.08652088412582444,
+        -0.2735617760021336,
+        0.5556863573221632,
+        -0.41606243045964253,
+        0.03812909522499397,
+        -0.05346582550703127,
+        0.004231263056029593,
+        0.16532053927432278,
+        -0.2511105279693692,
+        0.26304142051256396,
+        -0.8306209722525111,
+        1.2469466121426163,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.33622843190931856,
+        -0.10235975276099776,
+        -0.07550234857894723,
+        1.3437918694278368,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 9.375,
+      "source_index": 1125,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.002460977777777762,
+        -0.059640328888888886,
+        -0.002985911111111239
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.20989348910436528,
+      "optimizer_optimality": 0.8523381818041795,
+      "nfev": 140,
+      "lower_optimizer_nfev": 138,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.7272445494524724,
+      "leg_segment_errors_deg": [
+        0.3522573326837385,
+        0.7272445494524724,
+        0.28394252950822346,
+        0.14738485029535792,
+        0.13770826583365783,
+        0.07057962022004466
+      ],
+      "max_arm_segment_error_deg": 2.6754574056139795,
+      "arm_segment_errors_deg": [
+        0.9109076529493711,
+        0.684748390635513,
+        2.6754574056139795,
+        1.2945998602607596
+      ],
+      "torso_orientation_error_deg": 6.617756217557528e-05,
+      "foot_position_error_m": [
+        0.0003023298856462485,
+        0.0001983239913415668
+      ],
+      "foot_orientation_error_deg": [
+        0.4106802057690421,
+        0.054162097467341686
+      ],
+      "hand_position_error_m": {
+        "left": 0.009995425258946719,
+        "right": 0.011134210880775812
+      },
+      "root_target_nominal_xyz_m": [
+        -0.0012994701055249844,
+        -0.006797077925461733,
+        0.8000091297403709
+      ],
+      "root_correction_xyz_m": [
+        -0.0017894624271631739,
+        -0.0008487424526624182,
+        0.00017124264988200132
+      ],
+      "root_correction_norm_m": 0.001987929469150942,
+      "root_target_quat_xyzw": [
+        -0.00031235653848600396,
+        -0.0020440362440978083,
+        -0.0016216606747463073,
+        0.9999965472769803
+      ],
+      "root_target_xyz_m": [
+        -0.0030889325326881583,
+        -0.007645820378124151,
+        0.8001803723902529
+      ],
+      "root_target_z_m": 0.8001803723902529,
+      "root_target_rpy_deg": [
+        -0.035413757011837785,
+        -0.23428718887742112,
+        -0.18575669865355468
+      ],
+      "max_joint_step_deg": 12.588582488207761,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.2068143269579931,
+        0.056011007520720336,
+        0.12661131266696357,
+        0.6351871056174527,
+        -0.3179044470423052,
+        0.018564372858419723,
+        -0.13450394913562053,
+        -0.08249400114608436,
+        -0.2768900663034478,
+        0.5517711231278063,
+        -0.4114001731196754,
+        0.03155648132868809,
+        -0.04445054282501739,
+        0.004309345133131119,
+        0.17957762098731206,
+        -0.26043791401598626,
+        0.2717643013133014,
+        -1.0503331848306368,
+        1.2922543422306683,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.34749091799295556,
+        -0.07827582943697978,
+        -0.26149507202633954,
+        1.3110614854454428,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 9.5,
+      "source_index": 1140,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.03321981333333332,
+        -0.0977736311111111,
+        -0.0051759555555555
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 1.2437114387914203,
+      "optimizer_optimality": 1.2570389197843903,
+      "nfev": 372,
+      "lower_optimizer_nfev": 370,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 2.358052643557671,
+      "leg_segment_errors_deg": [
+        0.19221983145614327,
+        2.358052643557671,
+        0.28980623320282756,
+        0.42028259121912503,
+        1.0821285024938887,
+        0.09614659718679652
+      ],
+      "max_arm_segment_error_deg": 3.9598108336500957,
+      "arm_segment_errors_deg": [
+        0.8875087963090438,
+        0.645253287509649,
+        3.9598108336500957,
+        1.7733016850815153
+      ],
+      "torso_orientation_error_deg": 0.00031164833240844174,
+      "foot_position_error_m": [
+        0.0014612419382139647,
+        0.0012907233911001758
+      ],
+      "foot_orientation_error_deg": [
+        0.2380976796477903,
+        0.24043128470992173
+      ],
+      "hand_position_error_m": {
+        "left": 0.009584400943922725,
+        "right": 0.013270004433325953
+      },
+      "root_target_nominal_xyz_m": [
+        -0.002885018383461977,
+        -0.007416227826453675,
+        0.8002206116479048
+      ],
+      "root_correction_xyz_m": [
+        -0.00637128859203729,
+        -0.00276111920933273,
+        0.003713111055372028
+      ],
+      "root_correction_norm_m": 0.007874280368433467,
+      "root_target_quat_xyzw": [
+        0.002064488477288697,
+        -0.0026627575845580118,
+        -0.004953732476841053,
+        0.9999820539109294
+      ],
+      "root_target_xyz_m": [
+        -0.009256306975499267,
+        -0.010177347035786405,
+        0.8039337227032768
+      ],
+      "root_target_z_m": 0.8039337227032768,
+      "root_target_rpy_deg": [
+        0.23808427311279637,
+        -0.3039535736083182,
+        -0.5682929912095421
+      ],
+      "max_joint_step_deg": 8.161996068093197,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.267440737162787,
+        0.04044285237048803,
+        0.1107014277936909,
+        0.7151023097752545,
+        -0.3497045538004043,
+        0.0290938669297907,
+        -0.1363388193102824,
+        -0.08109312910346277,
+        -0.27413295032313634,
+        0.5334135380064705,
+        -0.3900576130263133,
+        0.02553379059332216,
+        -0.0230932922991073,
+        0.006058666145751683,
+        0.19412077861809518,
+        -0.2559810846912066,
+        0.26724530871453606,
+        -1.1213061103621278,
+        1.3104237814314708,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.3504644774543267,
+        -0.047128796296041595,
+        -0.4039487769493971,
+        1.2750160475275956,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 9.625,
+      "source_index": 1155,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.05805762666666661,
+        -0.10375730666666667,
+        -0.003172177777777785
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": false,
+      "optimizer_message": "lower: The maximum number of function evaluations is exceeded.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 3.060925129272176,
+      "optimizer_optimality": 2.598026932286459,
+      "nfev": 502,
+      "lower_optimizer_nfev": 500,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 3.4962644996630243,
+      "leg_segment_errors_deg": [
+        0.4191540675737026,
+        3.4962644996630243,
+        0.27678806251670063,
+        0.4987761015898718,
+        2.3722819376666577,
+        0.10882186658455413
+      ],
+      "max_arm_segment_error_deg": 4.429870646983117,
+      "arm_segment_errors_deg": [
+        0.926535053109113,
+        0.6463686755586262,
+        4.429870646983117,
+        1.9928335133221784
+      ],
+      "torso_orientation_error_deg": 3.406335562556589e-06,
+      "foot_position_error_m": [
+        0.0023113529888726197,
+        0.0022174197354274247
+      ],
+      "foot_orientation_error_deg": [
+        0.2545683032132764,
+        0.28698905058486074
+      ],
+      "hand_position_error_m": {
+        "left": 0.008461330712968652,
+        "right": 0.013076811176503188
+      },
+      "root_target_nominal_xyz_m": [
+        -0.00351031945204357,
+        -0.007555510807340598,
+        0.8008859872470231
+      ],
+      "root_correction_xyz_m": [
+        -0.013673642337360892,
+        -0.0027494240897399606,
+        0.006982546512333376
+      ],
+      "root_correction_norm_m": 0.015597556968711788,
+      "root_target_quat_xyzw": [
+        0.003565446817878609,
+        -0.0020080757693408955,
+        -0.005035013144648793,
+        0.9999789517101482
+      ],
+      "root_target_xyz_m": [
+        -0.017183961789404463,
+        -0.010304934897080557,
+        0.8078685337593565
+      ],
+      "root_target_z_m": 0.8078685337593565,
+      "root_target_rpy_deg": [
+        0.4097268467331515,
+        -0.2280471359001894,
+        -0.5777926710524156
+      ],
+      "max_joint_step_deg": 5.359030671877684,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.30950964336812337,
+        0.012855186749081867,
+        0.09413629088582544,
+        0.7525264885355899,
+        -0.3672957776198769,
+        0.03876585394397769,
+        -0.13960416407834167,
+        -0.08164127829785671,
+        -0.27481872417796027,
+        0.50893621002827,
+        -0.3644471434873734,
+        0.02229663371030356,
+        -0.009976998606193853,
+        0.011135617768292132,
+        0.20445695303684522,
+        -0.2445475578970442,
+        0.2626473991676374,
+        -1.0659719468414834,
+        1.3145350987305096,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.3478587620595242,
+        -0.024180176538357502,
+        -0.4974815068890266,
+        1.2510065900718756,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 9.75,
+      "source_index": 1170,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.06795515999999999,
+        -0.10493022222222222,
+        0.006372577777777666
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `ftol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 3.1124814549207462,
+      "optimizer_optimality": 2.32843916729298,
+      "nfev": 328,
+      "lower_optimizer_nfev": 326,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 3.441705102244058,
+      "leg_segment_errors_deg": [
+        0.5267933386652589,
+        3.441705102244058,
+        0.21734890942736068,
+        0.7051380647364558,
+        2.4854056704778134,
+        0.09127650322829733
+      ],
+      "max_arm_segment_error_deg": 4.291786452425108,
+      "arm_segment_errors_deg": [
+        1.0700908834057474,
+        0.6969465160088445,
+        4.291786452425108,
+        1.9544759862720735
+      ],
+      "torso_orientation_error_deg": 4.147580598859273e-07,
+      "foot_position_error_m": [
+        0.002298802165002596,
+        0.002216515015097014
+      ],
+      "foot_orientation_error_deg": [
+        0.3229878302919802,
+        0.2228118648428561
+      ],
+      "hand_position_error_m": {
+        "left": 0.006695280520452539,
+        "right": 0.01203410812300273
+      },
+      "root_target_nominal_xyz_m": [
+        -0.003339754344587844,
+        -0.008067438993785293,
+        0.8015115363033575
+      ],
+      "root_correction_xyz_m": [
+        -0.015691398721844455,
+        -0.003958671034648935,
+        0.006858823539429036
+      ],
+      "root_correction_norm_m": 0.017576533519255044,
+      "root_target_quat_xyzw": [
+        0.005042255507198198,
+        -0.00011409609160991285,
+        -0.0034755292744781527,
+        0.9999812414929313
+      ],
+      "root_target_xyz_m": [
+        -0.0190311530664323,
+        -0.012026110028434229,
+        0.8083703598427865
+      ],
+      "root_target_z_m": 0.8083703598427865,
+      "root_target_rpy_deg": [
+        0.5778443279850096,
+        -0.011066043292746727,
+        -0.39832798793270774
+      ],
+      "max_joint_step_deg": 11.69942152073394,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.319083437813793,
+        0.005855122974525749,
+        0.09157639496070778,
+        0.7617825825133857,
+        -0.3710316168822698,
+        0.03031092574587464,
+        -0.14554785517858101,
+        -0.08294897289408439,
+        -0.276678695780072,
+        0.5075718918390597,
+        -0.3624596966588155,
+        0.018398065415419274,
+        -0.00946694437247397,
+        0.009924695785352504,
+        0.20596773439637786,
+        -0.22117122008390144,
+        0.2590392386267449,
+        -0.8617785207259941,
+        1.294010513170915,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.34636111932558844,
+        -0.012766922713839828,
+        -0.5462484142184133,
+        1.244862277458954,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 9.875,
+      "source_index": 1185,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.06682909333333334,
+        -0.11324336,
+        0.015426266666666466
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 1.3293508161250693,
+      "optimizer_optimality": 0.7225385925870973,
+      "nfev": 218,
+      "lower_optimizer_nfev": 216,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 1.974677099870004,
+      "leg_segment_errors_deg": [
+        0.500097568509092,
+        1.974677099870004,
+        0.1394126669333149,
+        0.5162167872965077,
+        1.7926386247314536,
+        0.07563112340750357
+      ],
+      "max_arm_segment_error_deg": 3.5704891385250552,
+      "arm_segment_errors_deg": [
+        1.4604131578005615,
+        0.9176551228022742,
+        3.5704891385250552,
+        1.641694102044053
+      ],
+      "torso_orientation_error_deg": 2.6878564819303722e-06,
+      "foot_position_error_m": [
+        0.0014777608552146407,
+        0.001474463351045808
+      ],
+      "foot_orientation_error_deg": [
+        0.2353949815744911,
+        0.06063744660601878
+      ],
+      "hand_position_error_m": {
+        "left": 0.0066198273125104325,
+        "right": 0.010022778447098844
+      },
+      "root_target_nominal_xyz_m": [
+        -0.0024748846555959544,
+        -0.00900360784829103,
+        0.8013134692983802
+      ],
+      "root_correction_xyz_m": [
+        -0.01235427649843407,
+        -0.002385610522195326,
+        0.0045045326718540545
+      ],
+      "root_correction_norm_m": 0.013364508967978212,
+      "root_target_quat_xyzw": [
+        0.0050899693077433765,
+        0.0009869129204017038,
+        0.003232573494711148,
+        0.9999813341677609
+      ],
+      "root_target_xyz_m": [
+        -0.014829161154030024,
+        -0.011389218370486356,
+        0.8058180019702342
+      ],
+      "root_target_z_m": 0.8058180019702342,
+      "root_target_rpy_deg": [
+        0.5836334013363408,
+        0.11120439391573864,
+        0.3709976476303061
+      ],
+      "max_joint_step_deg": 8.0025396438213,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.2902041359245597,
+        0.01814614952905335,
+        0.09914115841291436,
+        0.7260541211792563,
+        -0.34825338477051476,
+        0.019550955592378683,
+        -0.14639023673580806,
+        -0.08933100591773445,
+        -0.28467450161831215,
+        0.525626540215692,
+        -0.3814935752314144,
+        0.02189494019972879,
+        -0.020172190599246517,
+        0.007730543035126463,
+        0.1968982566360406,
+        -0.21945671242388534,
+        0.2646696988532765,
+        -0.7221078554199382,
+        1.2525237640679077,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.3417038545103095,
+        -0.01859641092167124,
+        -0.5398377494354204,
+        1.2565649065532836,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 10.0,
+      "source_index": 1200,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.05585911555555553,
+        -0.12875824444444445,
+        0.01221457777777779
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 0.23142518872592152,
+      "optimizer_optimality": 1.2243515631048505,
+      "nfev": 244,
+      "lower_optimizer_nfev": 242,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.7154890913903605,
+      "leg_segment_errors_deg": [
+        0.47787185182727016,
+        0.47749665245330153,
+        0.13927633221353009,
+        0.34771706581485434,
+        0.7154890913903605,
+        0.11280392092126373
+      ],
+      "max_arm_segment_error_deg": 2.5943239738904036,
+      "arm_segment_errors_deg": [
+        1.806309905733569,
+        1.0156755494542054,
+        2.5943239738904036,
+        1.2074963384680124
+      ],
+      "torso_orientation_error_deg": 3.6194940073032134e-06,
+      "foot_position_error_m": [
+        0.00041394393825162256,
+        0.0004564380826262468
+      ],
+      "foot_orientation_error_deg": [
+        0.10934300191430087,
+        0.22460268449476753
+      ],
+      "hand_position_error_m": {
+        "left": 0.004999388670054801,
+        "right": 0.007423117031480716
+      },
+      "root_target_nominal_xyz_m": [
+        -0.0006452632542489686,
+        -0.008883523481690667,
+        0.8006224940846624
+      ],
+      "root_correction_xyz_m": [
+        -0.00707486836270604,
+        -0.0011186718866913567,
+        0.0011219136228468208
+      ],
+      "root_correction_norm_m": 0.007250095124674002,
+      "root_target_quat_xyzw": [
+        0.003218701081439744,
+        0.000535325124643033,
+        0.005804585142216111,
+        0.9999778298450852
+      ],
+      "root_target_xyz_m": [
+        -0.007720131616955009,
+        -0.010002195368382025,
+        0.8017444077075092
+      ],
+      "root_target_z_m": 0.8017444077075092,
+      "root_target_rpy_deg": [
+        0.3691866245546549,
+        0.059201451332482204,
+        0.6653544707395128
+      ],
+      "max_joint_step_deg": 4.861888390286673,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.23245944249471695,
+        0.038495972718184134,
+        0.11567908270573939,
+        0.6534348105170541,
+        -0.3294415305344738,
+        0.009790191382646377,
+        -0.14323751940897056,
+        -0.09035356236050832,
+        -0.2863317145371256,
+        0.5491725880129377,
+        -0.40730675589734544,
+        0.02724564454303384,
+        -0.030841020226315245,
+        0.003911299103046107,
+        0.18170576223928914,
+        -0.22215304356995044,
+        0.27578563872698353,
+        -0.6372518951449486,
+        1.189655764351713,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.3398223929067523,
+        -0.023058307116983538,
+        -0.5611056463136469,
+        1.2764173155538368,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 10.125,
+      "source_index": 1215,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.02817763111111113,
+        -0.13036013777777777,
+        0.0028222222222222815
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 0.07075522280616034,
+      "optimizer_optimality": 3.3820620450352066,
+      "nfev": 62,
+      "lower_optimizer_nfev": 60,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.3479461600933772,
+      "leg_segment_errors_deg": [
+        0.3479461600933772,
+        0.20838045757615342,
+        0.07388439440308835,
+        0.20444082420973825,
+        0.13404842937272396,
+        0.18012074755210575
+      ],
+      "max_arm_segment_error_deg": 1.659406863881527,
+      "arm_segment_errors_deg": [
+        1.659406863881527,
+        0.7803768408216266,
+        1.0177721777300073,
+        0.5251480176962189
+      ],
+      "torso_orientation_error_deg": 4.904220798360032e-06,
+      "foot_position_error_m": [
+        0.000255891672979891,
+        0.0002545555447663176
+      ],
+      "foot_orientation_error_deg": [
+        0.20129420563873704,
+        0.4032542506166614
+      ],
+      "hand_position_error_m": {
+        "left": 0.003641418691840443,
+        "right": 0.0027761046153768633
+      },
+      "root_target_nominal_xyz_m": [
+        0.0016623210994498483,
+        -0.006930678135135993,
+        0.8003696594670189
+      ],
+      "root_correction_xyz_m": [
+        -0.0019044827386443105,
+        -3.782364039949599e-05,
+        -0.001227325753134573
+      ],
+      "root_correction_norm_m": 0.0022660127170593177,
+      "root_target_quat_xyzw": [
+        0.0012132249106661564,
+        -2.8814296959098552e-05,
+        0.010791060250084885,
+        0.9999410383986306
+      ],
+      "root_target_xyz_m": [
+        -0.00024216163919446219,
+        -0.0069685017755354885,
+        0.7991423337138843
+      ],
+      "root_target_z_m": 0.7991423337138843,
+      "root_target_rpy_deg": [
+        0.1389816428537244,
+        -0.004801911287630899,
+        1.23658350454807
+      ],
+      "max_joint_step_deg": 7.6989819757820035,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.17724896655032304,
+        0.04024145748186052,
+        0.11515400114002242,
+        0.5732848371035391,
+        -0.3258632617697973,
+        0.012117535873363755,
+        -0.13098411564779716,
+        -0.09352075913888502,
+        -0.2930079946199226,
+        0.5573947138798857,
+        -0.4257006304352901,
+        0.03522816367534091,
+        -0.05072137838183096,
+        0.0020772608832487502,
+        0.1657585120376401,
+        -0.23638956976830253,
+        0.28840904135408735,
+        -0.6605742473953502,
+        1.1469936173112414,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.35075637784147273,
+        -0.030540350091780043,
+        -0.6954782308427412,
+        1.3305528492959176,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 10.25,
+      "source_index": 1230,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.01010694222222222,
+        -0.10613926222222221,
+        0.0014562666666666502
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.056496664806160404,
+      "optimizer_optimality": 0.5587805585431147,
+      "nfev": 59,
+      "lower_optimizer_nfev": 57,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.22767477376642395,
+      "leg_segment_errors_deg": [
+        0.21330338713623104,
+        0.22767477376642395,
+        0.07399213525128706,
+        0.15984151143663142,
+        0.13808137633569073,
+        0.05427859181096295
+      ],
+      "max_arm_segment_error_deg": 1.8748441478517115,
+      "arm_segment_errors_deg": [
+        1.8748441478517115,
+        0.5647556021912922,
+        0.908443964933122,
+        0.8787532889598826
+      ],
+      "torso_orientation_error_deg": 2.9138413780700262e-06,
+      "foot_position_error_m": [
+        3.91369812481031e-05,
+        6.645240501158504e-05
+      ],
+      "foot_orientation_error_deg": [
+        0.22481060100899766,
+        0.12910935234677393
+      ],
+      "hand_position_error_m": {
+        "left": 0.006479419700238552,
+        "right": 0.004688769653936639
+      },
+      "root_target_nominal_xyz_m": [
+        0.002567791142624856,
+        -0.0031965771156811985,
+        0.7999370040399723
+      ],
+      "root_correction_xyz_m": [
+        -0.0011701990013477635,
+        5.346235514319337e-05,
+        -0.0005813831991530202
+      ],
+      "root_correction_norm_m": 0.0013077577567845507,
+      "root_target_quat_xyzw": [
+        5.450839507019907e-06,
+        -0.0010468500858920476,
+        0.01341997213355954,
+        0.99990940010739
+      ],
+      "root_target_xyz_m": [
+        0.0013975921412770927,
+        -0.003143114760538005,
+        0.7993556208408192
+      ],
+      "root_target_z_m": 0.7993556208408192,
+      "root_target_rpy_deg": [
+        -0.0009853008714322438,
+        -0.11995778505219065,
+        1.5378635657790147
+      ],
+      "max_joint_step_deg": 9.632061204740262,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.15172006648557393,
+        0.03423030551847197,
+        0.11464068334515282,
+        0.5338347295652657,
+        -0.33420775287814647,
+        0.018790109653972036,
+        -0.12447469244794551,
+        -0.09658271601709881,
+        -0.29319618714667445,
+        0.55602790083216,
+        -0.42738886993175934,
+        0.04288929632349052,
+        -0.06255720643188377,
+        -0.0002553786577111202,
+        0.15662495948456218,
+        -0.26388162691696815,
+        0.2983216301246408,
+        -0.7129418773726081,
+        1.1101784342169267,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.35538662942144056,
+        -0.047316882654691535,
+        -0.8635894126190704,
+        1.3980462682374202,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 10.375,
+      "source_index": 1245,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.03142375111111112,
+        -0.05255711555555555,
+        -0.0019924888888889214
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.2082085793609933,
+      "optimizer_optimality": 2.186150964344511,
+      "nfev": 114,
+      "lower_optimizer_nfev": 112,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.5523378863828112,
+      "leg_segment_errors_deg": [
+        0.38791468541666035,
+        0.3125199371454582,
+        0.17184263047913112,
+        0.27393443235958626,
+        0.5523378863828112,
+        0.21488569931469598
+      ],
+      "max_arm_segment_error_deg": 3.5134870066334427,
+      "arm_segment_errors_deg": [
+        3.5134870066334427,
+        1.0833246822318752,
+        1.1919028598797097,
+        0.8452002875259694
+      ],
+      "torso_orientation_error_deg": 3.7834474507056484e-06,
+      "foot_position_error_m": [
+        0.00014563431472465458,
+        0.0001695969622769166
+      ],
+      "foot_orientation_error_deg": [
+        0.24828125278482918,
+        0.15617233679776982
+      ],
+      "hand_position_error_m": {
+        "left": 0.012574595988544778,
+        "right": 0.00888142124637985
+      },
+      "root_target_nominal_xyz_m": [
+        0.0007408819558469118,
+        8.051215195544652e-05,
+        0.799175299209679
+      ],
+      "root_correction_xyz_m": [
+        -0.0009844288942592423,
+        0.0006149992406945188,
+        -0.0005347368352117117
+      ],
+      "root_correction_norm_m": 0.0012779936607196245,
+      "root_target_quat_xyzw": [
+        0.0009262326331465345,
+        -0.002440481052483104,
+        0.01722533147306031,
+        0.999848225532748
+      ],
+      "root_target_xyz_m": [
+        -0.00024354693841233046,
+        0.0006955113926499653,
+        0.7986405623744673
+      ],
+      "root_target_z_m": 0.7986405623744673,
+      "root_target_rpy_deg": [
+        0.10130639649830689,
+        -0.28144548523175444,
+        1.9737331226825514
+      ],
+      "max_joint_step_deg": 6.14045284895604,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.15478010315281102,
+        0.022733341636819726,
+        0.1086072071578329,
+        0.5389580616541662,
+        -0.33613715556392854,
+        0.02657145093507969,
+        -0.1428688158859778,
+        -0.11292837996981962,
+        -0.2940852147737159,
+        0.5947956416390923,
+        -0.40766934266150845,
+        0.041370578263883635,
+        -0.07911777348663379,
+        -0.0067179782569024024,
+        0.1618116389282358,
+        -0.2835596890717367,
+        0.2916883071293903,
+        -0.7006140470645436,
+        1.0794219584180211,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.344452443142837,
+        -0.06269545517098617,
+        -0.7564182928413214,
+        1.4365583845225358,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 10.5,
+      "source_index": 1260,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.011572804444444446,
+        0.00016312444444444019,
+        -0.011909777777777908
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 0.756585442174101,
+      "optimizer_optimality": 0.6827944760143829,
+      "nfev": 368,
+      "lower_optimizer_nfev": 366,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 1.5460547429459928,
+      "leg_segment_errors_deg": [
+        0.4474354384262867,
+        0.6122858545710791,
+        0.16566566622285736,
+        0.7479398296867482,
+        1.5460547429459928,
+        0.5413739445562076
+      ],
+      "max_arm_segment_error_deg": 5.295227834164842,
+      "arm_segment_errors_deg": [
+        5.295227834164842,
+        1.709464855115334,
+        1.388081999487834,
+        0.9304714197350356
+      ],
+      "torso_orientation_error_deg": 0.0002729267010512629,
+      "foot_position_error_m": [
+        0.0006203188432515189,
+        0.0006979869890862459
+      ],
+      "foot_orientation_error_deg": [
+        0.2624001301915054,
+        0.23198909195706519
+      ],
+      "hand_position_error_m": {
+        "left": 0.01721042741866027,
+        "right": 0.011642728551900825
+      },
+      "root_target_nominal_xyz_m": [
+        -0.0015910944340998769,
+        0.0018109927200531603,
+        0.7991938059019339
+      ],
+      "root_correction_xyz_m": [
+        -0.002441141601913195,
+        0.002496020935237727,
+        0.001429691780086769
+      ],
+      "root_correction_norm_m": 0.0037727061130949507,
+      "root_target_quat_xyzw": [
+        0.001604013985653183,
+        -0.004011660646274284,
+        0.017857532458162174,
+        0.9998312068806908
+      ],
+      "root_target_xyz_m": [
+        -0.004032236036013072,
+        0.004307013655290888,
+        0.8006234976820207
+      ],
+      "root_target_z_m": 0.8006234976820207,
+      "root_target_rpy_deg": [
+        0.1755722917074635,
+        -0.46291221915744074,
+        2.045741102669187
+      ],
+      "max_joint_step_deg": 4.404333653896148,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.15074704307177625,
+        0.014511022661868246,
+        0.11036297656324358,
+        0.5247398820642182,
+        -0.3237772359539921,
+        0.03361827042401264,
+        -0.18890033880569035,
+        -0.12548150350668658,
+        -0.28880086692425405,
+        0.6716657652559724,
+        -0.42350451873197326,
+        0.032770724581942766,
+        -0.0942347287709803,
+        -0.016475326800822372,
+        0.17297166073224937,
+        -0.28433682562499896,
+        0.27466728195648676,
+        -0.6485249194166374,
+        1.0533519641778388,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.33765420988600503,
+        -0.05813540659292735,
+        -0.7858040688645513,
+        1.446294112139876,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 10.625,
+      "source_index": 1275,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.0193587511111111,
+        0.03058560755555555,
+        -0.011492088888888974
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 1.8617635316217689,
+      "optimizer_optimality": 0.49591421187628015,
+      "nfev": 420,
+      "lower_optimizer_nfev": 418,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 2.6654885338484577,
+      "leg_segment_errors_deg": [
+        0.6420805121418354,
+        1.526750295830669,
+        0.12934113744595796,
+        0.6475012928071607,
+        2.6654885338484577,
+        0.4561267140291544
+      ],
+      "max_arm_segment_error_deg": 6.454845079122862,
+      "arm_segment_errors_deg": [
+        6.454845079122862,
+        2.1676315333407317,
+        1.51185515002298,
+        0.9888866296406078
+      ],
+      "torso_orientation_error_deg": 1.2097378906180484e-05,
+      "foot_position_error_m": [
+        0.0014196966692230698,
+        0.0015055475255892248
+      ],
+      "foot_orientation_error_deg": [
+        0.2981117136477345,
+        0.3452196592644379
+      ],
+      "hand_position_error_m": {
+        "left": 0.018897585335447623,
+        "right": 0.012602289498040533
+      },
+      "root_target_nominal_xyz_m": [
+        -0.0031295364850703476,
+        0.002735835775914214,
+        0.8001503823284978
+      ],
+      "root_correction_xyz_m": [
+        -0.006932701834205889,
+        0.004577194499111681,
+        0.004133273461474852
+      ],
+      "root_correction_norm_m": 0.009278847650006559,
+      "root_target_quat_xyzw": [
+        -0.0005557301469679978,
+        -0.003929666822505381,
+        0.01925647591593216,
+        0.9998066998265049
+      ],
+      "root_target_xyz_m": [
+        -0.010062238319276237,
+        0.007313030275025895,
+        0.8042836557899726
+      ],
+      "root_target_z_m": 0.8042836557899726,
+      "root_target_rpy_deg": [
+        -0.07234323384633835,
+        -0.4489979082258629,
+        2.207066835328212
+      ],
+      "max_joint_step_deg": 6.85806066322792,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.1497309356431438,
+        0.013204348141322281,
+        0.1097070481546987,
+        0.5003211109991975,
+        -0.30136655742258806,
+        0.03888049414231771,
+        -0.23539924052207353,
+        -0.12169436684389491,
+        -0.28441166611004276,
+        0.7306145892451495,
+        -0.4447088280216354,
+        0.027329364823151573,
+        -0.11002364831056285,
+        -0.02038033337754502,
+        0.18386372231166878,
+        -0.2742160534756893,
+        0.23212383578665907,
+        -0.5288291805418042,
+        1.0510222290665259,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.335305605442179,
+        -0.05291037806546713,
+        -0.8837715136889653,
+        1.4503165270861653,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 10.75,
+      "source_index": 1290,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.04072748888888891,
+        0.046861306666666665,
+        0.0027206222222220244
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 3.5522513886244713,
+      "optimizer_optimality": 0.8753132993340939,
+      "nfev": 285,
+      "lower_optimizer_nfev": 283,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 3.877981070156522,
+      "leg_segment_errors_deg": [
+        0.8531480567194273,
+        2.2609652073921955,
+        0.13370721422925835,
+        0.46837692409965387,
+        3.877981070156522,
+        0.2980235528198227
+      ],
+      "max_arm_segment_error_deg": 6.86328964733087,
+      "arm_segment_errors_deg": [
+        6.86328964733087,
+        2.3347567242690057,
+        1.6410470043225782,
+        1.0286347817970554
+      ],
+      "torso_orientation_error_deg": 1.4341468043576664e-05,
+      "foot_position_error_m": [
+        0.0021350847015510336,
+        0.002278097763164912
+      ],
+      "foot_orientation_error_deg": [
+        0.2925937874452863,
+        0.49448696738607917
+      ],
+      "hand_position_error_m": {
+        "left": 0.01938945127688214,
+        "right": 0.012326058777339033
+      },
+      "root_target_nominal_xyz_m": [
+        -0.004217553593132124,
+        0.0036037305817477267,
+        0.8005824275096232
+      ],
+      "root_correction_xyz_m": [
+        -0.011061687275334388,
+        0.0058051338562756325,
+        0.006121882403833537
+      ],
+      "root_correction_norm_m": 0.013911791711815521,
+      "root_target_quat_xyzw": [
+        -0.0009720242269370486,
+        -0.0046852093415158695,
+        0.01804864785299224,
+        0.999825659949277
+      ],
+      "root_target_xyz_m": [
+        -0.015279240868466512,
+        0.00940886443802336,
+        0.8067043099134567
+      ],
+      "root_target_z_m": 0.8067043099134567,
+      "root_target_rpy_deg": [
+        -0.12106177238396433,
+        -0.5347892447512118,
+        2.068923671579464
+      ],
+      "max_joint_step_deg": 13.046832884332773,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.14747441562540337,
+        0.010668097710589299,
+        0.11269684636506662,
+        0.48257480952519366,
+        -0.2849216570305526,
+        0.04294180189881193,
+        -0.26850492978145457,
+        -0.11797709294682884,
+        -0.28045792101743516,
+        0.7690175724342819,
+        -0.46820678136156985,
+        0.0267100634465967,
+        -0.11845582029941155,
+        -0.025063170747628434,
+        0.19591956776021155,
+        -0.2625669610041114,
+        0.19545129538896852,
+        -0.4105673802515591,
+        1.0530932971188365,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.3439252247202615,
+        -0.04385631733520404,
+        -1.1114817044780407,
+        1.4429936505813552,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 10.875,
+      "source_index": 1305,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.05526588444444444,
+        0.06168530546666666,
+        0.009273822222222172
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `ftol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 4.720653813908267,
+      "optimizer_optimality": 2.831518494993494,
+      "nfev": 258,
+      "lower_optimizer_nfev": 256,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 4.436716358931252,
+      "leg_segment_errors_deg": [
+        0.8762924564506998,
+        2.8199384309421753,
+        0.16058695868243403,
+        0.5189338113914708,
+        4.436716358931252,
+        0.29276068547567
+      ],
+      "max_arm_segment_error_deg": 6.603079146271044,
+      "arm_segment_errors_deg": [
+        6.603079146271044,
+        2.249258842833739,
+        1.80133384531948,
+        1.095331065763214
+      ],
+      "torso_orientation_error_deg": 1.8329993689999917e-06,
+      "foot_position_error_m": [
+        0.0025539389472302256,
+        0.0026745152739231825
+      ],
+      "foot_orientation_error_deg": [
+        0.28309868707930924,
+        0.5348640169596618
+      ],
+      "hand_position_error_m": {
+        "left": 0.018857557454688853,
+        "right": 0.01176416128972543
+      },
+      "root_target_nominal_xyz_m": [
+        -0.004720002160741109,
+        0.004405614255511015,
+        0.8005948373117436
+      ],
+      "root_correction_xyz_m": [
+        -0.014790659854926676,
+        0.00457963790801395,
+        0.007332965996928896
+      ],
+      "root_correction_norm_m": 0.017132107069031916,
+      "root_target_quat_xyzw": [
+        0.0005930925013153764,
+        -0.00541527779810629,
+        0.016031830004199,
+        0.9998566414413472
+      ],
+      "root_target_xyz_m": [
+        -0.019510662015667785,
+        0.008985252163524964,
+        0.8079278033086725
+      ],
+      "root_target_z_m": 0.8079278033086725,
+      "root_target_rpy_deg": [
+        0.058008600499568574,
+        -0.621557933755893,
+        1.8369037145600269
+      ],
+      "max_joint_step_deg": 16.8161249223731,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.14571948454331446,
+        0.007986886014671757,
+        0.11678355574335494,
+        0.4697602466419505,
+        -0.2724685716994476,
+        0.04365429726440437,
+        -0.2863007308470008,
+        -0.12155225803447185,
+        -0.27899645119534877,
+        0.7904381991484997,
+        -0.47958928711913257,
+        0.02536579441900015,
+        -0.12333144711259159,
+        -0.028447430229129385,
+        0.2027242866933922,
+        -0.25952022530001867,
+        0.18009705205131582,
+        -0.360022370716289,
+        1.063135098562136,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.3621307497598641,
+        -0.038542098428514505,
+        -1.4049784518001271,
+        1.4356975104534004,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 11.0,
+      "source_index": 1320,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.061051439999999985,
+        0.07457677066666667,
+        0.009787466666666411
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: Both `ftol` and `xtol` termination conditions are satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 3.38204248941391,
+      "optimizer_optimality": 1.4983213330758915,
+      "nfev": 196,
+      "lower_optimizer_nfev": 194,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 3.5581461483462786,
+      "leg_segment_errors_deg": [
+        0.9456603155026373,
+        2.443342119285505,
+        0.18655535438417675,
+        0.7723255806384538,
+        3.5581461483462786,
+        0.2758340975723595
+      ],
+      "max_arm_segment_error_deg": 6.063774772689039,
+      "arm_segment_errors_deg": [
+        6.063774772689039,
+        2.068210380450561,
+        1.9226940899720515,
+        1.1421505652164528
+      ],
+      "torso_orientation_error_deg": 1.8429744255877749e-06,
+      "foot_position_error_m": [
+        0.002144336594627188,
+        0.002227258727862135
+      ],
+      "foot_orientation_error_deg": [
+        0.34914836914884434,
+        0.5128386260449562
+      ],
+      "hand_position_error_m": {
+        "left": 0.017626670456523125,
+        "right": 0.01115662402883529
+      },
+      "root_target_nominal_xyz_m": [
+        -0.004595980300659264,
+        0.0047823475949561696,
+        0.8006514602979009
+      ],
+      "root_correction_xyz_m": [
+        -0.013611992316369115,
+        0.005495617969789383,
+        0.006303371288413062
+      ],
+      "root_correction_norm_m": 0.015975626475677063,
+      "root_target_quat_xyzw": [
+        -0.000760251844648411,
+        -0.004969536145863241,
+        0.012805283178730038,
+        0.9999053707478225
+      ],
+      "root_target_xyz_m": [
+        -0.01820797261702838,
+        0.010277965564745552,
+        0.806954831586314
+      ],
+      "root_target_z_m": 0.806954831586314,
+      "root_target_rpy_deg": [
+        -0.09440707173081885,
+        -0.568306748598857,
+        1.4679042212750089
+      ],
+      "max_joint_step_deg": 15.444027195525223,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.14786667219461397,
+        0.01133874301074755,
+        0.12084242439374848,
+        0.4793346879295169,
+        -0.28197890241645773,
+        0.0453145754535259,
+        -0.2731991246201256,
+        -0.12673410168406385,
+        -0.28211434078515907,
+        0.7727112263286349,
+        -0.4645580262343609,
+        0.03482030253620737,
+        -0.11769586552581968,
+        -0.02094559198456544,
+        0.19991973103399552,
+        -0.2635148021384563,
+        0.1879711432840187,
+        -0.3917459426140544,
+        1.073280346206626,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.37812610566246474,
+        -0.040339595385145734,
+        -1.6745275761295884,
+        1.43437415081404,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 11.125,
+      "source_index": 1335,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.05847249333333335,
+        0.079852012,
+        0.010950222222222195
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `ftol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 1.2825975205845728,
+      "optimizer_optimality": 2.1651257786314337,
+      "nfev": 416,
+      "lower_optimizer_nfev": 414,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 1.9734592651468996,
+      "leg_segment_errors_deg": [
+        0.6313441750470334,
+        1.4469760376829057,
+        0.22997043321557228,
+        0.7373763252681005,
+        1.9734592651468996,
+        0.4036920936520147
+      ],
+      "max_arm_segment_error_deg": 5.1238680461838095,
+      "arm_segment_errors_deg": [
+        5.1238680461838095,
+        1.7728176365871489,
+        1.9824085357251888,
+        1.1540472934202408
+      ],
+      "torso_orientation_error_deg": 2.398983645692073e-06,
+      "foot_position_error_m": [
+        0.0012040726498765868,
+        0.0012171694279171337
+      ],
+      "foot_orientation_error_deg": [
+        0.4041368094203026,
+        0.37433649488208026
+      ],
+      "hand_position_error_m": {
+        "left": 0.01505270754760684,
+        "right": 0.01097322338746488
+      },
+      "root_target_nominal_xyz_m": [
+        -0.0034772896129243286,
+        0.0043124544284358895,
+        0.8004205401189054
+      ],
+      "root_correction_xyz_m": [
+        -0.006915374546948551,
+        0.0034411108087144997,
+        0.0038827571443270097
+      ],
+      "root_correction_norm_m": 0.008645198191149702,
+      "root_target_quat_xyzw": [
+        -0.0007871685720202171,
+        -0.0046071171034833165,
+        0.012559184822559672,
+        0.9999102068257063
+      ],
+      "root_target_xyz_m": [
+        -0.01039266415987288,
+        0.007753565237150389,
+        0.8043032972632325
+      ],
+      "root_target_z_m": 0.8043032972632325,
+      "root_target_rpy_deg": [
+        -0.09682936759400203,
+        -0.5267638726053208,
+        1.43967524333968
+      ],
+      "max_joint_step_deg": 7.9872450499326435,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.14427127883285729,
+        0.015642340116447356,
+        0.11807021375630508,
+        0.4963693952416868,
+        -0.3034346441500141,
+        0.039110708232535055,
+        -0.222451829683939,
+        -0.13353650212446094,
+        -0.29384727350223716,
+        0.7110682664014432,
+        -0.43886132965314617,
+        0.035638750285785156,
+        -0.11074957300100204,
+        -0.014940082696178058,
+        0.1911339470431284,
+        -0.2648773436036779,
+        0.20062128242367747,
+        -0.4427339542080718,
+        1.0852715323524165,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.3850855831110895,
+        -0.0410811713903319,
+        -1.8139313004145319,
+        1.4330855682791326,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 11.25,
+      "source_index": 1350,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.042770777777777796,
+        0.07072167155555555,
+        0.007687733333333169
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 0.4037256774992663,
+      "optimizer_optimality": 1.8607507609018883,
+      "nfev": 402,
+      "lower_optimizer_nfev": 400,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.9664501466444801,
+      "leg_segment_errors_deg": [
+        0.4829072231264146,
+        0.48936073324331025,
+        0.28685560877544836,
+        0.6884878005953544,
+        0.9664501466444801,
+        0.470923684076276
+      ],
+      "max_arm_segment_error_deg": 2.942509364714661,
+      "arm_segment_errors_deg": [
+        2.942509364714661,
+        1.073160749476455,
+        1.9232723108623166,
+        1.111104148654389
+      ],
+      "torso_orientation_error_deg": 3.4396394136391035e-06,
+      "foot_position_error_m": [
+        0.00034978661095710255,
+        0.0003335694413231891
+      ],
+      "foot_orientation_error_deg": [
+        0.48799932327137757,
+        0.3143463059832654
+      ],
+      "hand_position_error_m": {
+        "left": 0.008649440177760362,
+        "right": 0.010837042524193099
+      },
+      "root_target_nominal_xyz_m": [
+        -0.0013299157589305077,
+        0.0028769915230567604,
+        0.8000643601130965
+      ],
+      "root_correction_xyz_m": [
+        -0.0016777861278847877,
+        0.002417282021269834,
+        0.0012615703176597107
+      ],
+      "root_correction_norm_m": 0.0032015274991286625,
+      "root_target_quat_xyzw": [
+        -0.00042759348703868085,
+        -0.0031577098475750946,
+        0.010771433706267394,
+        0.9999369091338912
+      ],
+      "root_target_xyz_m": [
+        -0.0030077018868152955,
+        0.005294273544326595,
+        0.8013259304307562
+      ],
+      "root_target_z_m": 0.8013259304307562,
+      "root_target_rpy_deg": [
+        -0.05289418192495783,
+        -0.36129867436159285,
+        1.2345122899198953
+      ],
+      "max_joint_step_deg": 5.200175668369884,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.1441303761388967,
+        0.01995936882399553,
+        0.1178825574893534,
+        0.5155551834054445,
+        -0.32568634548298786,
+        0.03395758018206193,
+        -0.16785571758079296,
+        -0.12297868024767492,
+        -0.28493051425844107,
+        0.620308079306292,
+        -0.4079229133736181,
+        0.03744001777510148,
+        -0.10073660252035056,
+        -0.01107569534173938,
+        0.17659433334824454,
+        -0.2586713545880527,
+        0.219974377500947,
+        -0.5294432693615786,
+        1.1150723988365527,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.3837902724724678,
+        -0.03846962232895093,
+        -1.8190340608562034,
+        1.4302450252201793,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 11.375,
+      "source_index": 1365,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.013776960000000005,
+        0.045255349333333326,
+        0.002353733333333219
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.12256737444066426,
+      "optimizer_optimality": 0.5828242152310106,
+      "nfev": 115,
+      "lower_optimizer_nfev": 113,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.4235442284795048,
+      "leg_segment_errors_deg": [
+        0.4235442284795048,
+        0.1395588705109925,
+        0.3373309687033914,
+        0.16626349553188682,
+        0.17280916616724254,
+        0.08379525642949134
+      ],
+      "max_arm_segment_error_deg": 1.8070340493699142,
+      "arm_segment_errors_deg": [
+        0.47472513774026615,
+        0.2738935890727719,
+        1.8070340493699142,
+        1.0678082740126909
+      ],
+      "torso_orientation_error_deg": 3.740873579815123e-06,
+      "foot_position_error_m": [
+        0.00010326409237537205,
+        7.87752893514157e-05
+      ],
+      "foot_orientation_error_deg": [
+        0.6204323169725577,
+        0.15415732855497333
+      ],
+      "hand_position_error_m": {
+        "left": 0.001337136802116033,
+        "right": 0.011177439985867472
+      },
+      "root_target_nominal_xyz_m": [
+        0.0016731894720911232,
+        0.00041217210012981783,
+        0.8000300757773805
+      ],
+      "root_correction_xyz_m": [
+        -1.4263359212645205e-05,
+        0.0016101892946587832,
+        0.0003361826085817987
+      ],
+      "root_correction_norm_m": 0.001644971657616824,
+      "root_target_quat_xyzw": [
+        -0.0003436694073242651,
+        -0.00034818085698705355,
+        0.006193121208116012,
+        0.9999807027693739
+      ],
+      "root_target_xyz_m": [
+        0.001658926112878478,
+        0.002022361394788601,
+        0.8003662583859623
+      ],
+      "root_target_z_m": 0.8003662583859623,
+      "root_target_rpy_deg": [
+        -0.03962796265567396,
+        -0.03965392535484044,
+        0.7096977491692315
+      ],
+      "max_joint_step_deg": 9.034545877981795,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.14310906424539846,
+        0.02718138478884097,
+        0.12229011578975453,
+        0.5191542976219472,
+        -0.3362789258458538,
+        0.02743463481564139,
+        -0.1346535697183798,
+        -0.09939420858965747,
+        -0.269941197697577,
+        0.552950007228746,
+        -0.4063299461076247,
+        0.0427586247322347,
+        -0.08705249331529577,
+        -0.009068284115216737,
+        0.16273361329397146,
+        -0.24860913004744886,
+        0.24006647822765725,
+        -0.6409270682940884,
+        1.1750696314894906,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.3737783441955187,
+        -0.03055552202686932,
+        -1.6613514888629393,
+        1.4245473747733504,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 11.5,
+      "source_index": 1380,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.02557554222222222,
+        0.0025907999999999903,
+        0.0014957777777775405
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.1291843199790603,
+      "optimizer_optimality": 2.2002261475431535,
+      "nfev": 83,
+      "lower_optimizer_nfev": 81,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.3624272391305268,
+      "leg_segment_errors_deg": [
+        0.3624272391305268,
+        0.12363362994238264,
+        0.249031503836875,
+        0.3583086028669696,
+        0.2321493655840843,
+        0.09958624991812438
+      ],
+      "max_arm_segment_error_deg": 1.6894354079622333,
+      "arm_segment_errors_deg": [
+        0.8936807376467082,
+        0.561037932877129,
+        1.6894354079622333,
+        1.0305054330643963
+      ],
+      "torso_orientation_error_deg": 2.8826485900794526e-06,
+      "foot_position_error_m": [
+        0.0001642986396499232,
+        0.00015989753772587407
+      ],
+      "foot_orientation_error_deg": [
+        0.415976840493038,
+        0.06330753809544061
+      ],
+      "hand_position_error_m": {
+        "left": 0.006552511295918852,
+        "right": 0.01135271980177724
+      },
+      "root_target_nominal_xyz_m": [
+        0.0033145584842889744,
+        -0.002649985624149603,
+        0.7997790623302576
+      ],
+      "root_correction_xyz_m": [
+        0.0004611492375776553,
+        0.0010032183706499833,
+        9.990319537919322e-05
+      ],
+      "root_correction_norm_m": 0.0011086416765461388,
+      "root_target_quat_xyzw": [
+        -0.0025650647060109226,
+        0.0005700242615154867,
+        0.0008849299213586799,
+        0.9999961561998274
+      ],
+      "root_target_xyz_m": [
+        0.0037757077218666295,
+        -0.0016467672534996199,
+        0.7998789655256369
+      ],
+      "root_target_z_m": 0.7998789655256369,
+      "root_target_rpy_deg": [
+        -0.2938773112923638,
+        0.0655798437192594,
+        0.1012376785807385
+      ],
+      "max_joint_step_deg": 11.619610463533059,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.1448147350401808,
+        0.04302102437655584,
+        0.12956823923688526,
+        0.5302974461056054,
+        -0.34259331487892425,
+        0.017617568757201343,
+        -0.13179151478716616,
+        -0.08536737379345707,
+        -0.2676695062251295,
+        0.5451877333611275,
+        -0.41197868482163813,
+        0.03948070504870069,
+        -0.072727177006936,
+        -0.00493616593496788,
+        0.16091151503306025,
+        -0.24205044133214304,
+        0.24621086411386972,
+        -0.7119894409267677,
+        1.2355368234082627,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.36410403496919974,
+        -0.02917332294675674,
+        -1.4585510284751029,
+        1.4224030245504742,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 11.625,
+      "source_index": 1395,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.04367896888888889,
+        -0.045933360000000006,
+        -0.0036293777777778313
+      ],
+      "human_foot_contact": [
+        true,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.15993768458522722,
+      "optimizer_optimality": 3.2026653057321117,
+      "nfev": 106,
+      "lower_optimizer_nfev": 104,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.49049924603980755,
+      "leg_segment_errors_deg": [
+        0.49049924603980755,
+        0.16881414944157638,
+        0.05424939829005335,
+        0.4314455452933502,
+        0.25381632964862755,
+        0.1149529309637989
+      ],
+      "max_arm_segment_error_deg": 1.5867452704295135,
+      "arm_segment_errors_deg": [
+        1.0321462943224067,
+        0.679910933125507,
+        1.5867452704295135,
+        0.9935872622644196
+      ],
+      "torso_orientation_error_deg": 8.988023529143217e-07,
+      "foot_position_error_m": [
+        0.00033225064911663157,
+        0.0003247815984867591
+      ],
+      "foot_orientation_error_deg": [
+        0.30867500770720524,
+        0.06692607906105712
+      ],
+      "hand_position_error_m": {
+        "left": 0.00859404339269387,
+        "right": 0.011285505304757356
+      },
+      "root_target_nominal_xyz_m": [
+        0.0044645573853100895,
+        -0.005127805014521684,
+        0.8001522431113215
+      ],
+      "root_correction_xyz_m": [
+        5.9660698252911947e-05,
+        0.0001445909548931008,
+        -0.0007815404926262005
+      ],
+      "root_correction_norm_m": 0.0007970391990155364,
+      "root_target_quat_xyzw": [
+        -0.0024895934370102266,
+        0.0010650519830085186,
+        0.000878590541535478,
+        0.999995947825516
+      ],
+      "root_target_xyz_m": [
+        0.004524218083563001,
+        -0.004983214059628583,
+        0.7993707026186953
+      ],
+      "root_target_z_m": 0.7993707026186953,
+      "root_target_rpy_deg": [
+        -0.2851798359538707,
+        0.12229621541501196,
+        0.10037508708786999
+      ],
+      "max_joint_step_deg": 10.066166294590904,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.15096286292929942,
+        0.0481021194903574,
+        0.12471359169038074,
+        0.5426050681137982,
+        -0.3328584838733151,
+        0.014250601857031779,
+        -0.1324695603438156,
+        -0.08010013597999423,
+        -0.26839060748093396,
+        0.5469966979413716,
+        -0.4142412836429661,
+        0.034543721858305815,
+        -0.06922757355209005,
+        -0.007153445801317098,
+        0.1587561151119584,
+        -0.23794893269568013,
+        0.23805695587734302,
+        -0.7345285035305331,
+        1.2716403006235326,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.35632745549521655,
+        -0.03354087863768421,
+        -1.2828632835812142,
+        1.4248663495720035,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 11.75,
+      "source_index": 1410,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.05537820888888889,
+        -0.08518708444444444,
+        0.0007394222222221192
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.1246724734263219,
+      "optimizer_optimality": 2.3642662141504482,
+      "nfev": 60,
+      "lower_optimizer_nfev": 58,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 0.4404460045381544,
+      "leg_segment_errors_deg": [
+        0.4404460045381544,
+        0.09692188429268604,
+        0.10826937008205931,
+        0.4208455733732647,
+        0.20004477969335077,
+        0.13732214392474254
+      ],
+      "max_arm_segment_error_deg": 1.4884710677319668,
+      "arm_segment_errors_deg": [
+        1.0549567766665713,
+        0.657243212399415,
+        1.4884710677319668,
+        0.8877095062050592
+      ],
+      "torso_orientation_error_deg": 2.061956544404717e-05,
+      "foot_position_error_m": [
+        8.364456816982388e-05,
+        9.604598296880196e-05
+      ],
+      "foot_orientation_error_deg": [
+        0.30380761471786055,
+        0.06633989479104833
+      ],
+      "hand_position_error_m": {
+        "left": 0.008116756290219178,
+        "right": 0.009825398289811
+      },
+      "root_target_nominal_xyz_m": [
+        0.005219377932342923,
+        -0.006042098403764773,
+        0.8002728324826625
+      ],
+      "root_correction_xyz_m": [
+        0.00014334188491417328,
+        7.092894431695827e-05,
+        -0.0004629950584578799
+      ],
+      "root_correction_norm_m": 0.0004898389891271231,
+      "root_target_quat_xyzw": [
+        -0.002246507015458348,
+        0.0005329227642534832,
+        0.0026609635495370336,
+        0.9999937942170166
+      ],
+      "root_target_xyz_m": [
+        0.005362719817257096,
+        -0.005971169459447814,
+        0.7998098374242045
+      ],
+      "root_target_z_m": 0.7998098374242045,
+      "root_target_rpy_deg": [
+        -0.2572676566979598,
+        0.06175309719366126,
+        0.30478649312556216
+      ],
+      "max_joint_step_deg": 10.858085752421044,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.15152677636230866,
+        0.05272172312356511,
+        0.12014791405519636,
+        0.5440986275507073,
+        -0.33967631835571,
+        0.018639653147292393,
+        -0.12731231563854217,
+        -0.07974577904424117,
+        -0.2719812904673148,
+        0.5432391712476807,
+        -0.4147244144590594,
+        0.03416263815066782,
+        -0.06586799415792884,
+        -0.008839646082932359,
+        0.15888969995163962,
+        -0.23275218444490275,
+        0.2277183307983259,
+        -0.6700009873804192,
+        1.2675491103387795,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.37272706299457337,
+        -0.030330979255713462,
+        -1.4723726304248472,
+        1.413822711035688,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 11.875,
+      "source_index": 1425,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.06459163555555555,
+        -0.10034862666666668,
+        0.002246488888888676
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 0.09235728001024193,
+      "optimizer_optimality": 0.8951065367764796,
+      "nfev": 68,
+      "lower_optimizer_nfev": 65,
+      "arm_optimizer_nfev": 3,
+      "max_leg_segment_error_deg": 0.4226279027400494,
+      "leg_segment_errors_deg": [
+        0.048339477232196934,
+        0.10616225693247978,
+        0.1362997221873911,
+        0.4226279027400494,
+        0.21604815616607906,
+        0.13294178348614827
+      ],
+      "max_arm_segment_error_deg": 1.3895229041833976,
+      "arm_segment_errors_deg": [
+        1.0784323114190508,
+        0.6855885290760357,
+        1.3895229041833976,
+        0.7986272785494333
+      ],
+      "torso_orientation_error_deg": 6.061206558457701e-07,
+      "foot_position_error_m": [
+        4.83061087870736e-05,
+        4.7415647732239175e-05
+      ],
+      "foot_orientation_error_deg": [
+        0.27241052130294685,
+        0.05389547500151444
+      ],
+      "hand_position_error_m": {
+        "left": 0.007704518952644184,
+        "right": 0.008864492071558823
+      },
+      "root_target_nominal_xyz_m": [
+        0.005427174118004375,
+        -0.004980553721885759,
+        0.8002318269843085
+      ],
+      "root_correction_xyz_m": [
+        0.00017640876251455968,
+        7.686597603768343e-05,
+        -0.00015028878738145658
+      ],
+      "root_correction_norm_m": 0.0002441621374757616,
+      "root_target_quat_xyzw": [
+        -0.002192067145964527,
+        0.0012611198771662576,
+        0.0019854150815032247,
+        0.9999948312592607
+      ],
+      "root_target_xyz_m": [
+        0.005603582880518935,
+        -0.0049036877458480755,
+        0.8000815381969271
+      ],
+      "root_target_z_m": 0.8000815381969271,
+      "root_target_rpy_deg": [
+        -0.2509057792611729,
+        0.14501182186767927,
+        0.2271951728855487
+      ],
+      "max_joint_step_deg": 4.180927804526595,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.14875857638601983,
+        0.06291911682138766,
+        0.13600433777518958,
+        0.5358865142029955,
+        -0.33896102931163785,
+        0.020792952803245186,
+        -0.1282428553867609,
+        -0.08100117152192839,
+        -0.2704661933655719,
+        0.5415164232803481,
+        -0.41337814598117895,
+        0.03538802903920195,
+        -0.06326842116255198,
+        -0.007331582604821174,
+        0.15790633901484732,
+        -0.23433547801963545,
+        0.22749327562237467,
+        -0.6424506148730125,
+        1.2587056969616903,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.3854256882310488,
+        -0.03020160775980884,
+        -1.5453435864020142,
+        1.406555320175291,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 12.0,
+      "source_index": 1440,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.06987314222222224,
+        -0.08506403555555554,
+        0.002466622222222048
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 0.07638153332549069,
+      "optimizer_optimality": 1.0142229530904971,
+      "nfev": 44,
+      "lower_optimizer_nfev": 41,
+      "arm_optimizer_nfev": 3,
+      "max_leg_segment_error_deg": 0.30020945743400274,
+      "leg_segment_errors_deg": [
+        0.21607762818160664,
+        0.02472090816965992,
+        0.022728846586292904,
+        0.11662833807285453,
+        0.30020945743400274,
+        0.12649888741234352
+      ],
+      "max_arm_segment_error_deg": 1.228788294175753,
+      "arm_segment_errors_deg": [
+        1.0744182955983967,
+        0.7092040237504593,
+        1.228788294175753,
+        0.765183926062162
+      ],
+      "torso_orientation_error_deg": 2.195719696721146e-06,
+      "foot_position_error_m": [
+        0.00014438757955166734,
+        0.00014979375416034301
+      ],
+      "foot_orientation_error_deg": [
+        0.07555552451696922,
+        0.3632415092042699
+      ],
+      "hand_position_error_m": {
+        "left": 0.0069052322799716325,
+        "right": 0.008254748510409865
+      },
+      "root_target_nominal_xyz_m": [
+        0.003337781720671648,
+        -0.0028505908411287184,
+        0.7987418700065436
+      ],
+      "root_correction_xyz_m": [
+        -5.373314557347152e-05,
+        8.147083045901219e-06,
+        -3.1238640069905005e-05
+      ],
+      "root_correction_norm_m": 6.268555279164224e-05,
+      "root_target_quat_xyzw": [
+        0.0009461388207707836,
+        0.0026441718428355868,
+        -0.0015399309606919543,
+        0.999994870881463
+      ],
+      "root_target_xyz_m": [
+        0.0032840485750981765,
+        -0.002842443758082817,
+        0.7987106313664737
+      ],
+      "root_target_z_m": 0.7987106313664737,
+      "root_target_rpy_deg": [
+        0.10795394278065486,
+        0.3031665929045196,
+        -0.176178248510783
+      ],
+      "max_joint_step_deg": 2.149999195131281,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.1581892827976599,
+        0.058721500186461856,
+        0.15337231885476707,
+        0.5459555325379877,
+        -0.3455529791336333,
+        0.023246809063262167,
+        -0.14970053057863458,
+        -0.0943410878849299,
+        -0.26291748480162064,
+        0.5698843128130275,
+        -0.4181871154656147,
+        0.03872876922409289,
+        -0.05748787588704059,
+        -0.013373639650195456,
+        0.16469358288968605,
+        -0.24257833118086888,
+        0.2439634050878489,
+        -0.6799751797432814,
+        1.2392222189421105,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.39266301298187417,
+        -0.028346548470956544,
+        -1.525906176715282,
+        1.399163146390671,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 12.125,
+      "source_index": 1455,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.04417624444444446,
+        -0.04829894666666666,
+        -0.019230622222222493
+      ],
+      "human_foot_contact": [
+        false,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.1896842708423555,
+      "optimizer_optimality": 1.0494343898287979,
+      "nfev": 204,
+      "lower_optimizer_nfev": 201,
+      "arm_optimizer_nfev": 3,
+      "max_leg_segment_error_deg": 0.6000873491948947,
+      "leg_segment_errors_deg": [
+        0.6000873491948947,
+        0.41535169901588204,
+        0.16396477287555436,
+        0.015129285408999774,
+        0.5354871492638973,
+        0.26173958953491205
+      ],
+      "max_arm_segment_error_deg": 1.1363284192266656,
+      "arm_segment_errors_deg": [
+        1.1363284192266656,
+        0.7317177524534039,
+        1.0671132749527192,
+        0.7000002192002999
+      ],
+      "torso_orientation_error_deg": 2.6923859381929586e-06,
+      "foot_position_error_m": [
+        0.00032324161812352355,
+        0.0003631290211125601
+      ],
+      "foot_orientation_error_deg": [
+        0.15769526162244538,
+        0.6889108706877405
+      ],
+      "hand_position_error_m": {
+        "left": 0.005216142538380927,
+        "right": 0.007245406052876322
+      },
+      "root_target_nominal_xyz_m": [
+        0.0003069655118012544,
+        -0.001343036654462777,
+        0.7957552305619657
+      ],
+      "root_correction_xyz_m": [
+        -0.0018052044984810467,
+        -0.0006801635302149353,
+        0.0007495038985044848
+      ],
+      "root_correction_norm_m": 0.0020695752711713754,
+      "root_target_quat_xyzw": [
+        0.003192398391158724,
+        0.003922543088877627,
+        -0.0018104187416735603,
+        0.9999855722120234
+      ],
+      "root_target_xyz_m": [
+        -0.0014982389866797924,
+        -0.0020232001846777125,
+        0.7965047344604702
+      ],
+      "root_target_z_m": 0.7965047344604702,
+      "root_target_rpy_deg": [
+        0.36501659951099574,
+        0.4501507646045238,
+        -0.20602756334495187
+      ],
+      "max_joint_step_deg": 3.18437687264347,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.1767849782723448,
+        0.05424110406517615,
+        0.15408008116283825,
+        0.5632432500304502,
+        -0.3434233183548245,
+        0.019751239782921207,
+        -0.17490141284553512,
+        -0.10823035095544252,
+        -0.2653787985600306,
+        0.6037687405520028,
+        -0.43031300630338315,
+        0.04013800840663607,
+        -0.056996965855612224,
+        -0.020008800630834843,
+        0.176714278637311,
+        -0.2565180625612942,
+        0.26911375897144396,
+        -0.7355530407952701,
+        1.210759052374518,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.4015093866894913,
+        -0.02872481000092539,
+        -1.5392883363735028,
+        1.394444483075946,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 12.25,
+      "source_index": 1470,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        0.0040939155555555495,
+        -0.017839266666666673,
+        -0.0641152444444445
+      ],
+      "human_foot_contact": [
+        true,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.23087171099766374,
+      "optimizer_optimality": 0.47850837156476583,
+      "nfev": 244,
+      "lower_optimizer_nfev": 241,
+      "arm_optimizer_nfev": 3,
+      "max_leg_segment_error_deg": 0.8909844194338586,
+      "leg_segment_errors_deg": [
+        0.8909844194338586,
+        0.6980806229302088,
+        0.25710312641255234,
+        0.13432063559728744,
+        0.3848140421616785,
+        0.06610794859673724
+      ],
+      "max_arm_segment_error_deg": 1.1787588139722915,
+      "arm_segment_errors_deg": [
+        1.1787588139722915,
+        0.6952399885084185,
+        0.9744630469960888,
+        0.6460602663974139
+      ],
+      "torso_orientation_error_deg": 1.6442775519195505e-06,
+      "foot_position_error_m": [
+        0.00017359157359650768,
+        0.00022904778680951955
+      ],
+      "foot_orientation_error_deg": [
+        0.3167488087590144,
+        0.20287616038325404
+      ],
+      "hand_position_error_m": {
+        "left": 0.0037368720319721762,
+        "right": 0.006264085617258045
+      },
+      "root_target_nominal_xyz_m": [
+        -0.002568566234481354,
+        -0.0008996698666107404,
+        0.7916033696283455
+      ],
+      "root_correction_xyz_m": [
+        -0.0031504776239302218,
+        -0.0015764967951156226,
+        0.002564105636170068
+      ],
+      "root_correction_norm_m": 0.004357234113211494,
+      "root_target_quat_xyzw": [
+        0.0018273236259767956,
+        0.006811519595170288,
+        -4.219848880236833e-05,
+        0.9999751308449917
+      ],
+      "root_target_xyz_m": [
+        -0.005719043858411576,
+        -0.002476166661726363,
+        0.7941674752645156
+      ],
+      "root_target_z_m": 0.7941674752645156,
+      "root_target_rpy_deg": [
+        0.20937761317009265,
+        0.780556218656137,
+        -0.0034094827246813992
+      ],
+      "max_joint_step_deg": 2.9247742231579954,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.20592310726121008,
+        0.06042754786521735,
+        0.15111912993667978,
+        0.5958128251335868,
+        -0.3522268318910055,
+        0.01951277462305026,
+        -0.19720921425920088,
+        -0.12358878931980556,
+        -0.28847144357686305,
+        0.630116234847571,
+        -0.4419287580127076,
+        0.042329809963775444,
+        -0.057797525430018974,
+        -0.01780843144766955,
+        0.18487934988923613,
+        -0.2744098927133293,
+        0.2854234776764768,
+        -0.7865999808668365,
+        1.1937053805240778,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.4091620642121463,
+        -0.03170008329026956,
+        -1.5394561539330727,
+        1.3944766420557344,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 12.375,
+      "source_index": 1485,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.035246733333333335,
+        -0.002705382222222219,
+        -0.12705080000000013
+      ],
+      "human_foot_contact": [
+        true,
+        false
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.23521221263102324,
+      "optimizer_optimality": 0.7397307213894205,
+      "nfev": 256,
+      "lower_optimizer_nfev": 253,
+      "arm_optimizer_nfev": 3,
+      "max_leg_segment_error_deg": 0.9084253736078374,
+      "leg_segment_errors_deg": [
+        0.9084253736078374,
+        0.6201851670710987,
+        0.25149718826700784,
+        0.27068190377100104,
+        0.4783687866991015,
+        0.10279167161296256
+      ],
+      "max_arm_segment_error_deg": 1.1308876921387716,
+      "arm_segment_errors_deg": [
+        1.1308876921387716,
+        0.6090246437411416,
+        0.8368514162852831,
+        0.5285943891979975
+      ],
+      "torso_orientation_error_deg": 0.00010593256191711806,
+      "foot_position_error_m": [
+        9.554564713644883e-05,
+        0.00019881255668821956
+      ],
+      "foot_orientation_error_deg": [
+        0.33006332844967873,
+        0.052157721708485406
+      ],
+      "hand_position_error_m": {
+        "left": 0.0027925891245388266,
+        "right": 0.004902122780709203
+      },
+      "root_target_nominal_xyz_m": [
+        -0.004453632622915299,
+        -0.0009911746807247702,
+        0.7860140778949327
+      ],
+      "root_correction_xyz_m": [
+        -0.005196705993525591,
+        -0.0006899352991973057,
+        0.005361137541715092
+      ],
+      "root_correction_norm_m": 0.0074982371022401136,
+      "root_target_quat_xyzw": [
+        0.0007614072530014017,
+        0.00761260338887309,
+        0.0025441449667889925,
+        0.9999674973993039
+      ],
+      "root_target_xyz_m": [
+        -0.00965033861644089,
+        -0.0016811099799220759,
+        0.7913752154366478
+      ],
+      "root_target_z_m": 0.7913752154366478,
+      "root_target_rpy_deg": [
+        0.08947776974522073,
+        0.8721234353779571,
+        0.2922273879880737
+      ],
+      "max_joint_step_deg": 2.400675480887089,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.23100605383850284,
+        0.06212303383699805,
+        0.14540105081406077,
+        0.630071642610465,
+        -0.36439826246161044,
+        0.02155138165417813,
+        -0.21650028235939003,
+        -0.12976558044235645,
+        -0.29368951887773903,
+        0.6588980934104073,
+        -0.4466847004923526,
+        0.04367373179534448,
+        -0.060199603417365785,
+        -0.015081054387365692,
+        0.1904552790026863,
+        -0.2887601280055267,
+        0.2937767637714723,
+        -0.8284996722802144,
+        1.1861136662895468,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.41706495766399465,
+        -0.0337303836735875,
+        -1.552951356185767,
+        1.3929785710014246,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 12.5,
+      "source_index": 1500,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.0602561377777778,
+        0.0033584444444444417,
+        -0.21135057777777788
+      ],
+      "human_foot_contact": [
+        true,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.2372903229315736,
+      "optimizer_optimality": 0.49302522724133463,
+      "nfev": 373,
+      "lower_optimizer_nfev": 370,
+      "arm_optimizer_nfev": 3,
+      "max_leg_segment_error_deg": 0.9057843811654086,
+      "leg_segment_errors_deg": [
+        0.9057843811654086,
+        0.467130607544997,
+        0.19148070380738505,
+        0.3384380132947887,
+        0.5036028530405395,
+        0.028174420550765845
+      ],
+      "max_arm_segment_error_deg": 1.0430528459680888,
+      "arm_segment_errors_deg": [
+        1.0430528459680888,
+        0.5176013575737025,
+        0.6999223693078687,
+        0.34896503841656684
+      ],
+      "torso_orientation_error_deg": 1.9269566043518694e-06,
+      "foot_position_error_m": [
+        0.00013693269284559506,
+        0.00022916626092356018
+      ],
+      "foot_orientation_error_deg": [
+        0.4021597478731781,
+        0.11511377714585604
+      ],
+      "hand_position_error_m": {
+        "left": 0.0023071918808553666,
+        "right": 0.0034407087453587485
+      },
+      "root_target_nominal_xyz_m": [
+        -0.0056791465312367746,
+        -0.0012408713584951432,
+        0.7796912456906584
+      ],
+      "root_correction_xyz_m": [
+        -0.00868833574377487,
+        6.835029372922726e-05,
+        0.009266953154000765
+      ],
+      "root_correction_norm_m": 0.012703081142685566,
+      "root_target_quat_xyzw": [
+        0.001255588736657659,
+        0.007977334437547402,
+        0.004194650833583863,
+        0.9999585944110787
+      ],
+      "root_target_xyz_m": [
+        -0.014367482275011645,
+        -0.0011725210647659159,
+        0.7889581988446591
+      ],
+      "root_target_z_m": 0.7889581988446591,
+      "root_target_rpy_deg": [
+        0.1477273319137055,
+        0.9135325192065865,
+        0.48186638142271754
+      ],
+      "max_joint_step_deg": 1.7227713948499266,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.2524593034817711,
+        0.061329076920735616,
+        0.14364208081791657,
+        0.656931034994457,
+        -0.37070467595232875,
+        0.023915910047155632,
+        -0.23633662196654348,
+        -0.13787946489601238,
+        -0.29560209150751493,
+        0.6869285256764176,
+        -0.4541363550294958,
+        0.04296357446759506,
+        -0.06207607124868801,
+        -0.015737162371881278,
+        0.19426215525876753,
+        -0.29755832895986495,
+        0.2985693545578665,
+        -0.8585677053795209,
+        1.1817480303936183,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.4227441802166738,
+        -0.03404563685466555,
+        -1.551705267247721,
+        1.390049576931366,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 12.625,
+      "source_index": 1515,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.07543687111111111,
+        0.006169264888888887,
+        -0.3064030222222224
+      ],
+      "human_foot_contact": [
+        true,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 0.5161134680438814,
+      "optimizer_optimality": 0.5679761425861259,
+      "nfev": 384,
+      "lower_optimizer_nfev": 381,
+      "arm_optimizer_nfev": 3,
+      "max_leg_segment_error_deg": 1.1703951661243082,
+      "leg_segment_errors_deg": [
+        1.1703951661243082,
+        0.5274794430679453,
+        0.1452176977607823,
+        1.0207333408756734,
+        0.6112841764778545,
+        0.13988447870728132
+      ],
+      "max_arm_segment_error_deg": 0.9484283286338323,
+      "arm_segment_errors_deg": [
+        0.9484283286338323,
+        0.43059077654315076,
+        0.6079875757028097,
+        0.23259984735393133
+      ],
+      "torso_orientation_error_deg": 2.940450322935935e-06,
+      "foot_position_error_m": [
+        0.00014169892291325073,
+        0.0002552210838760577
+      ],
+      "foot_orientation_error_deg": [
+        0.7422824391395333,
+        0.5153630958079068
+      ],
+      "hand_position_error_m": {
+        "left": 0.0021331120113360596,
+        "right": 0.002448227407203458
+      },
+      "root_target_nominal_xyz_m": [
+        -0.006460810732682889,
+        -0.001703712205338397,
+        0.7729190844333285
+      ],
+      "root_correction_xyz_m": [
+        -0.012786653086761485,
+        0.002193733521468817,
+        0.013464048383163424
+      ],
+      "root_correction_norm_m": 0.018697367803746295,
+      "root_target_quat_xyzw": [
+        -0.00021228999946934106,
+        0.007575353209550246,
+        0.007015867190621631,
+        0.9999466718601899
+      ],
+      "root_target_xyz_m": [
+        -0.019247463819444373,
+        0.0004900213161304202,
+        0.7863831328164919
+      ],
+      "root_target_z_m": 0.7863831328164919,
+      "root_target_rpy_deg": [
+        -0.01823716425550284,
+        0.868229142104592,
+        0.8038506618855394
+      ],
+      "max_joint_step_deg": 2.4501083505517625,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.2742939947811954,
+        0.06458376386779,
+        0.1426626287132577,
+        0.6869899602951198,
+        -0.3780180395484197,
+        0.027237638894473424,
+        -0.25178528302636566,
+        -0.14708193017164353,
+        -0.3054033594727376,
+        0.7121727616660554,
+        -0.4588532780557677,
+        0.044392523605368675,
+        -0.06484604798343105,
+        -0.011739237393596943,
+        0.19842109159742644,
+        -0.30478565724470646,
+        0.3014653714203119,
+        -0.883904360620283,
+        1.1790492928148457,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.4219566165507879,
+        -0.0344710998733036,
+        -1.5089428094999853,
+        1.3890072731590115,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 12.75,
+      "source_index": 1530,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.08424728444444443,
+        0.005186228444444441,
+        -0.40810462222222244
+      ],
+      "human_foot_contact": [
+        true,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 2.158148457403261,
+      "optimizer_optimality": 0.5829396770792004,
+      "nfev": 402,
+      "lower_optimizer_nfev": 399,
+      "arm_optimizer_nfev": 3,
+      "max_leg_segment_error_deg": 2.435340228521357,
+      "leg_segment_errors_deg": [
+        2.414645593046474,
+        0.9233574315791347,
+        0.3153875307350823,
+        2.435340228521357,
+        1.2455028303044342,
+        0.5087647529596406
+      ],
+      "max_arm_segment_error_deg": 0.9137556720759434,
+      "arm_segment_errors_deg": [
+        0.9137556720759434,
+        0.39099844601965106,
+        0.5515228626213154,
+        0.21669385574798863
+      ],
+      "torso_orientation_error_deg": 9.95747278740943e-07,
+      "foot_position_error_m": [
+        0.0003180506600431374,
+        0.0003539531473962854
+      ],
+      "foot_orientation_error_deg": [
+        1.3672615905764263,
+        1.2099630408274418
+      ],
+      "hand_position_error_m": {
+        "left": 0.0022012155941288102,
+        "right": 0.002307774676359953
+      },
+      "root_target_nominal_xyz_m": [
+        -0.006832924412383567,
+        -0.002386964630858176,
+        0.7664088828800524
+      ],
+      "root_correction_xyz_m": [
+        -0.017736833187259948,
+        0.0054581055715394065,
+        0.018281200979234843
+      ],
+      "root_correction_norm_m": 0.02604973084670804,
+      "root_target_quat_xyzw": [
+        -0.001439222196885918,
+        0.006109128062695962,
+        0.008426398309829256,
+        0.9999447999791318
+      ],
+      "root_target_xyz_m": [
+        -0.024569757599643513,
+        0.0030711409406812304,
+        0.7846900838592872
+      ],
+      "root_target_z_m": 0.7846900838592872,
+      "root_target_rpy_deg": [
+        -0.15902679415066892,
+        0.7014230907153333,
+        0.9646511393927261
+      ],
+      "max_joint_step_deg": 3.4596299485685362,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.28876562465443584,
+        0.06938480070559185,
+        0.14960909144435547,
+        0.7071076577365601,
+        -0.38054764032922445,
+        0.03163686321269422,
+        -0.2620855175536193,
+        -0.15879780131877244,
+        -0.31666413596388726,
+        0.7294319080459212,
+        -0.4581904520838045,
+        0.04775806920751726,
+        -0.06513271633649109,
+        -0.009422741595223784,
+        0.20179363480498147,
+        -0.30911515865766503,
+        0.30312516836636066,
+        -0.8985921702883228,
+        1.1780074243404748,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.41881874875871766,
+        -0.03218964699413775,
+        -1.4485608759968622,
+        1.3862488440797909,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 12.875,
+      "source_index": 1545,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.08759839111111109,
+        -7.11200000000009e-05,
+        -0.5058652711111112
+      ],
+      "human_foot_contact": [
+        true,
+        true
+      ]
+    },
+    {
+      "optimizer_success": false,
+      "optimizer_message": "lower: The maximum number of function evaluations is exceeded.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 4.821641811945126,
+      "optimizer_optimality": 5.882791914703638,
+      "nfev": 502,
+      "lower_optimizer_nfev": 500,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 3.8298718776918323,
+      "leg_segment_errors_deg": [
+        3.5468464048233925,
+        1.372570774001647,
+        0.4990728692733833,
+        3.8298718776918323,
+        1.8583971908500907,
+        0.8033051971549143
+      ],
+      "max_arm_segment_error_deg": 0.9465746585430773,
+      "arm_segment_errors_deg": [
+        0.9465746585430773,
+        0.4277126014689632,
+        0.472895893425014,
+        0.4020016144754172
+      ],
+      "torso_orientation_error_deg": 3.7038734626037027e-06,
+      "foot_position_error_m": [
+        0.0004473682935416636,
+        0.0005173592146609896
+      ],
+      "foot_orientation_error_deg": [
+        2.002505573593485,
+        1.8495244277142955
+      ],
+      "hand_position_error_m": {
+        "left": 0.002139231464042928,
+        "right": 0.0030152654743857126
+      },
+      "root_target_nominal_xyz_m": [
+        -0.006968188480197951,
+        -0.0028035063821457854,
+        0.7626756036261921
+      ],
+      "root_correction_xyz_m": [
+        -0.020881608883630866,
+        0.006083249041170085,
+        0.02158903502554823
+      ],
+      "root_correction_norm_m": 0.03064529232688402,
+      "root_target_quat_xyzw": [
+        -0.0014991147672679833,
+        0.004582147534711922,
+        0.008731414572316206,
+        0.9999502582521048
+      ],
+      "root_target_xyz_m": [
+        -0.027849797363828817,
+        0.0032797426590243,
+        0.7842646386517403
+      ],
+      "root_target_z_m": 0.7842646386517403,
+      "root_target_rpy_deg": [
+        -0.16720000015572736,
+        0.5265566574436803,
+        0.9998024484243441
+      ],
+      "max_joint_step_deg": 13.096967018950652,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.2924491238289126,
+        0.0753399828218349,
+        0.1583836159198728,
+        0.7126024724467409,
+        -0.3775677903105252,
+        0.03205137549476602,
+        -0.26418976449118725,
+        -0.16627380645288095,
+        -0.32646034400476104,
+        0.7347143182025743,
+        -0.45680198662204385,
+        0.04802776152273211,
+        -0.06559651298843668,
+        -0.010265747767202071,
+        0.2056253916182021,
+        -0.30844641963434316,
+        0.3022394653380712,
+        -0.8958269926544654,
+        1.180946026950864,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.4400725140740473,
+        -0.027926317045139818,
+        -1.6771460725026577,
+        1.3776310735706727,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 13.0,
+      "source_index": 1560,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.08841570666666662,
+        -0.003614137777777776,
+        -0.5619078311111112
+      ],
+      "human_foot_contact": [
+        true,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `ftol` termination condition is satisfied.; arms: `gtol` termination condition is satisfied.",
+      "optimizer_cost": 3.5294457368475673,
+      "optimizer_optimality": 4.546794235297412,
+      "nfev": 294,
+      "lower_optimizer_nfev": 292,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 3.391033098441773,
+      "leg_segment_errors_deg": [
+        2.9108194000947614,
+        1.2682911834342896,
+        0.43087396569796926,
+        3.391033098441773,
+        1.3322534946861253,
+        0.608275028497569
+      ],
+      "max_arm_segment_error_deg": 0.8914761296474193,
+      "arm_segment_errors_deg": [
+        0.8914761296474193,
+        0.47635855245068015,
+        0.5444010120017597,
+        0.4837566123969889
+      ],
+      "torso_orientation_error_deg": 1.5926868722618265e-07,
+      "foot_position_error_m": [
+        0.0003156650173135264,
+        0.0004776285237408612
+      ],
+      "foot_orientation_error_deg": [
+        1.788922865502438,
+        1.6387060030242073
+      ],
+      "hand_position_error_m": {
+        "left": 0.002174471559160812,
+        "right": 0.003994435523694031
+      },
+      "root_target_nominal_xyz_m": [
+        -0.006758294545589693,
+        -0.002781912638899426,
+        0.7638638992223339
+      ],
+      "root_correction_xyz_m": [
+        -0.02188890375559187,
+        0.0034280894033748444,
+        0.02056815790476125
+      ],
+      "root_correction_norm_m": 0.03023119290028575,
+      "root_target_quat_xyzw": [
+        -0.0011348505408409005,
+        0.005110371018905535,
+        0.008558475985683328,
+        0.9999496730891518
+      ],
+      "root_target_xyz_m": [
+        -0.028647198301181565,
+        0.0006461767644754183,
+        0.7844320571270952
+      ],
+      "root_target_z_m": 0.7844320571270952,
+      "root_target_rpy_deg": [
+        -0.125032512671415,
+        0.5866991444251992,
+        0.9801143559560836
+      ],
+      "max_joint_step_deg": 11.017147925132411,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.29469967947141484,
+        0.07630844756391868,
+        0.15392858080039884,
+        0.7112114726716824,
+        -0.37480817197336724,
+        0.0275478893752051,
+        -0.26703252099316954,
+        -0.16078945027736413,
+        -0.324318684872379,
+        0.7341598723515749,
+        -0.4558123478027665,
+        0.04153328295554944,
+        -0.0650781169756227,
+        -0.009955222981305677,
+        0.20489765723297843,
+        -0.30636853630531574,
+        0.2979609165391323,
+        -0.898831669400653,
+        1.1921680420926846,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.45440462759231737,
+        -0.028355848094547186,
+        -1.86943157797548,
+        1.3711776941015206,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 13.125,
+      "source_index": 1575,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.08591691111111108,
+        -0.004474351111111122,
+        -0.5440708222222224
+      ],
+      "human_foot_contact": [
+        true,
+        true
+      ]
+    },
+    {
+      "optimizer_success": true,
+      "optimizer_message": "lower: `xtol` termination condition is satisfied.; arms: `ftol` termination condition is satisfied.",
+      "optimizer_cost": 1.2651656654774974,
+      "optimizer_optimality": 2.189101668418619,
+      "nfev": 118,
+      "lower_optimizer_nfev": 116,
+      "arm_optimizer_nfev": 2,
+      "max_leg_segment_error_deg": 1.8476816754815883,
+      "leg_segment_errors_deg": [
+        1.8476816754815883,
+        0.722089798684431,
+        0.2029989190303361,
+        1.805501928724506,
+        0.6822118809810936,
+        0.2974930805960552
+      ],
+      "max_arm_segment_error_deg": 0.9316872485819385,
+      "arm_segment_errors_deg": [
+        0.9316872485819385,
+        0.5037800586797572,
+        0.659516886054108,
+        0.4743024249210617
+      ],
+      "torso_orientation_error_deg": 6.128913152399783e-07,
+      "foot_position_error_m": [
+        0.0002238932535974156,
+        0.0002537987930152965
+      ],
+      "foot_orientation_error_deg": [
+        1.2157126037242383,
+        1.036341288770436
+      ],
+      "hand_position_error_m": {
+        "left": 0.0023292749342492466,
+        "right": 0.004447653829845681
+      },
+      "root_target_nominal_xyz_m": [
+        -0.006150713509726772,
+        -0.002836164679186157,
+        0.7688698711814879
+      ],
+      "root_correction_xyz_m": [
+        -0.01919398633437246,
+        0.004014591109539721,
+        0.01619753908849962
+      ],
+      "root_correction_norm_m": 0.025433960086945668,
+      "root_target_quat_xyzw": [
+        -0.0009008874043942151,
+        0.006507342648684022,
+        0.009686548709775637,
+        0.9999315044879976
+      ],
+      "root_target_xyz_m": [
+        -0.025344699844099233,
+        0.0011784264303535638,
+        0.7850674102699875
+      ],
+      "root_target_z_m": 0.7850674102699875,
+      "root_target_rpy_deg": [
+        -0.09601208946640484,
+        0.7466565781760136,
+        1.1094124260221658
+      ],
+      "max_joint_step_deg": 4.002436047470307,
+      "self_collision_penetrations": [],
+      "min_nonfloor_contact_dist_m": null,
+      "joint_limits_ok": true,
+      "feasible": true,
+      "q": [
+        -0.2898110134124118,
+        0.06795623238034712,
+        0.14445730393906575,
+        0.7029659832190917,
+        -0.37662310726859266,
+        0.030162466786642715,
+        -0.2627167697481081,
+        -0.1561345698179216,
+        -0.3170017384015212,
+        0.7272493911764206,
+        -0.45663752815607844,
+        0.0453742003511903,
+        -0.06657973189185741,
+        -0.00983046726889879,
+        0.201982997537828,
+        -0.29876830408138333,
+        0.29976582861944695,
+        -0.8822744730409763,
+        1.1886122458445854,
+        0.100885,
+        0.590095,
+        -0.053232,
+        -0.4430838147999362,
+        -0.02919648500425567,
+        -1.799575890846615,
+        1.3775456304266556,
+        -0.03781,
+        0.012106,
+        0.057681
+      ],
+      "source_t": 13.25,
+      "source_index": 1590,
+      "lower_body_motion_scale": 0.1,
+      "arm_motion_scale": 0.12,
+      "arm_motion_scale_left": 0.12,
+      "arm_motion_scale_right": 0.1,
+      "part_motion_scales": {
+        "lower": 0.1,
+        "arms": 0.12,
+        "arms_left": 0.12,
+        "arms_right": 0.1,
+        "torso": 0.1,
+        "root": 0.1,
+        "feet": 0.1
+      },
+      "human_pelvis_delta_xyz_m": [
+        -0.0797802711111111,
+        -0.009668933333333324,
+        -0.46915493333333347
+      ],
+      "human_foot_contact": [
+        true,
+        true
+      ]
+    }
+  ]
+}

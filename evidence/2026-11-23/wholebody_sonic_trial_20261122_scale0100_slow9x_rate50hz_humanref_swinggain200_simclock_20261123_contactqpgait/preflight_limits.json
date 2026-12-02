@@ -1,0 +1,13 @@
+{
+  "duration_s": 36.0,
+  "sample_period_s": 0.02,
+  "sample_rate_hz": 50.0,
+  "sample_count": 1801,
+  "operator_update_hz": 50.0,
+  "run_mode": "human_reference",
+  "overlay_gain": 1.0,
+  "max_reference_speed_rad_s": 0.7160423654619774,
+  "max_reference_acceleration_rad_s2": 0.73790202817709,
+  "first_reference_max_delta_from_base_rad": 0.0,
+  "max_reference_step_rad": 0.014289308382205546
+}

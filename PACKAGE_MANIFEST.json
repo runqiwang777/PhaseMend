@@ -1,6 +1,10 @@
 {
   "files": [
     {
+      "sha256": "c2e716fb99a668b40b97bc7b87383b13bb72e89c0c464bc6928148d9eb254d55",
+      "path": ".gitattributes"
+    },
+    {
       "sha256": "8c322d8d69e43717d90f5ad75ce01cd1a38418101ded3d9facc156f9f8e43807",
       "path": ".gitignore"
     },
@@ -9,20 +13,32 @@
       "path": "LICENSE"
     },
     {
-      "sha256": "c0114fc7fa15cb9fce333b0774eb1582f7ae1c889b8442acbebdadbdf4684d1b",
+      "sha256": "c0cacf1c54feda3da1a5e247d0a044b804ed3343972406950d01a8ce382aa9cf",
       "path": "README.md"
     },
     {
-      "sha256": "ec8596694210a07678c38878e3e64e039ce76bda1a4bf6759501246b6137fd48",
-      "path": "requirements-sim.lock.txt"
-    },
-    {
-      "sha256": "678814b3f769b74d716adb250099e0f319397d63f5c1211c57375b68db8a6be7",
+      "sha256": "4d7a531f3fcda567382a57f5a4c40365e65a8710921dd230d4b94878312261c3",
       "path": "THIRD_PARTY_NOTICES.md"
     },
     {
       "sha256": "47c9e6f5fe93ab42d36e4ea12b4202e473d2c22e46e225b35041dbd77a40a16c",
       "path": "configs/g1_reference_anchor.json"
+    },
+    {
+      "sha256": "edfc38902e0fc0c1df15b1f503bea7bb33fc5868a9c02ad14a877f9fb0eb05a6",
+      "path": "configs/pose_B_balanced_2cm.json"
+    },
+    {
+      "sha256": "0c407fb9d96587b5eebf7a23efbf8f84473b6a242b88d11ccba5c207fbe3ad75",
+      "path": "data/human/human_skeleton_candidate.npz"
+    },
+    {
+      "sha256": "9c743ac295844e2eda39778bb9bf0d82d1946919abfd6b8049881ec566c5736c",
+      "path": "data/reference/joint_reference_candidate.npz"
+    },
+    {
+      "sha256": "aa2c58ef17fb99d9b87df8cacb1381df686f2b4b7f3fe80a037e69b89b2cf0a4",
+      "path": "data/reference/preflight.json"
     },
     {
       "sha256": "bb5ea3f4a9a5f1381ebe6883f5bc9a1023d3b8d0c5b3d4ab88594293e748ef3f",
@@ -31,6 +47,42 @@
     {
       "sha256": "0cfbde3e9b0c785601bca36b85e5167da651c4bc15a8c5220c3ba5a38b3581d1",
       "path": "docs/weekly-plan.md"
+    },
+    {
+      "sha256": "188787bfd247713e0e9d5d12c292a4a8b89c7a9cc8daf1fc13d3da371df8c185",
+      "path": "evidence/2026-11-23/wholebody_sonic_trial_20261122_scale0100_slow9x_rate50hz_humanref_swinggain200_simclock_20261123_contactqpgait/case.json"
+    },
+    {
+      "sha256": "9ef3cf6f143db3f2efa3e549b8c475f5da39f3719e9d970a1e3c201300e7b9c8",
+      "path": "evidence/2026-11-23/wholebody_sonic_trial_20261122_scale0100_slow9x_rate50hz_humanref_swinggain200_simclock_20261123_contactqpgait/experiment.json"
+    },
+    {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "evidence/2026-11-23/wholebody_sonic_trial_20261122_scale0100_slow9x_rate50hz_humanref_swinggain200_simclock_20261123_contactqpgait/human_reference.start"
+    },
+    {
+      "sha256": "f755d27d86519b5c8681455ac029e179bb0b2909644c605e5bb0ca9574ff1d44",
+      "path": "evidence/2026-11-23/wholebody_sonic_trial_20261122_scale0100_slow9x_rate50hz_humanref_swinggain200_simclock_20261123_contactqpgait/input.jsonl"
+    },
+    {
+      "sha256": "bd0db52de6c880fb22d715b8cacbc6659fe2fe2ec1c1a04c4c142cd5db0b2241",
+      "path": "evidence/2026-11-23/wholebody_sonic_trial_20261122_scale0100_slow9x_rate50hz_humanref_swinggain200_simclock_20261123_contactqpgait/preflight_limits.json"
+    },
+    {
+      "sha256": "5d356c3f9d19990c9c6fdef3ffe0290234a5f88160d07d4db0a7ccb05c2c1ec9",
+      "path": "evidence/2026-11-23/wholebody_sonic_trial_20261122_scale0100_slow9x_rate50hz_humanref_swinggain200_simclock_20261123_contactqpgait/qa_mid.png"
+    },
+    {
+      "sha256": "c74692d0a3f6f329225b5e54f1e7abbf6d9fb477cb524079a91977aae44d29dc",
+      "path": "evidence/2026-11-23/wholebody_sonic_trial_20261122_scale0100_slow9x_rate50hz_humanref_swinggain200_simclock_20261123_contactqpgait/review.json"
+    },
+    {
+      "sha256": "8ff7f4817c542452a9f52178081edfbc062eaec48b0815144547da649d4f4670",
+      "path": "evidence/2026-11-23/wholebody_sonic_trial_20261122_scale0100_slow9x_rate50hz_humanref_swinggain200_simclock_20261123_contactqpgait/session_result.json"
+    },
+    {
+      "sha256": "5065ab4dd4a773e74bae2714420aace6fd6c7ffac48915e5c0f63423aa6463d3",
+      "path": "evidence/2026-11-23/wholebody_sonic_trial_20261122_scale0100_slow9x_rate50hz_humanref_swinggain200_simclock_20261123_contactqpgait/真人到SONIC全身动态对齐_QP仿真时钟.mp4"
     },
     {
       "sha256": "e380f0edc5ca9a0de93f46759380fac2ca0a734b5f30fc981fc8d0d6dac69d2d",
@@ -57,7 +109,7 @@
       "path": "experiments/render_contact_qp_clock_trial.py"
     },
     {
-      "sha256": "2f285cec30d3bbe460cfebe9018a9f4871c4d94ac6759c9d96cbd88f155333b3",
+      "sha256": "15326a987cfe60e9b765d313207b7700d2760cb6f506c7be192f0911f188a1bb",
       "path": "experiments/run_wholebody_sonic_trial.py"
     },
     {
@@ -109,8 +161,16 @@
       "path": "reports/2026-11-24/wholebody-alignment-stage.md"
     },
     {
-      "sha256": "c37717cac311a152af8c7a5f1e351c0475b53e9a18e35eecc5083938dd53f6f1",
+      "sha256": "8c712adb23a17ee9008e6b4f9c73f265715aaa854ecbe170c2fa2b95283b1358",
       "path": "repro/README.md"
+    },
+    {
+      "sha256": "d90e4b9200dcf8abea4df298f5f15b731b41421ac9bee42b82c9a94f35f8f4e5",
+      "path": "repro/local_trial_20261123.md"
+    },
+    {
+      "sha256": "ec8596694210a07678c38878e3e64e039ce76bda1a4bf6759501246b6137fd48",
+      "path": "requirements-sim.lock.txt"
     },
     {
       "sha256": "6d1685540277e140537053fba6f296681522dcc4d3c9553864a18e586a7ce6de",
@@ -157,6 +217,10 @@
       "path": "takeover/takeover/protocol.py"
     },
     {
+      "sha256": "94badeeb3125a36447fe9e7a2e573c41a14e14d7826ea88f977d83c60bc0fc20",
+      "path": "takeover/takeover/range_contact_qp.py"
+    },
+    {
       "sha256": "68f3a5032e633dcd62ec86ca68e6dcc97063e211e13a58bed0dfe40196be2a19",
       "path": "takeover/takeover/range_contact_qp_gait.py"
     },
@@ -167,10 +231,6 @@
     {
       "sha256": "30a7a05a6508edac9663a49cbee3b9a1368a687bce943f36195582db6930ffd9",
       "path": "takeover/takeover/range_contact_qp_sparse.py"
-    },
-    {
-      "sha256": "94badeeb3125a36447fe9e7a2e573c41a14e14d7826ea88f977d83c60bc0fc20",
-      "path": "takeover/takeover/range_contact_qp.py"
     },
     {
       "sha256": "55505901b5b79e7c359e458ce200c26e386bdb023676b4c81783ac092862b8d5",
@@ -193,16 +253,20 @@
       "path": "takeover/takeover/runtime.py"
     },
     {
+      "sha256": "28c477a2be3139e188c9b8e6e900e1a441eb9d7dc8bbe71319cacf3632cc0371",
+      "path": "takeover/takeover/session.py"
+    },
+    {
+      "sha256": "80886d9e63872bea9bb720626ad27fa6107e988e8df3d9726e02bf799f62f73b",
+      "path": "takeover/takeover/session_contact_qp.py"
+    },
+    {
       "sha256": "b7d435d45b314ba11079419da7307da452b630162aac01b7c2eb1c6471134a64",
       "path": "takeover/takeover/session_contact_qp_owned.py"
     },
     {
       "sha256": "9da12ed835002fbdc0abb9ecff63402c32a7545e54005a9b88fea0566bf0d024",
       "path": "takeover/takeover/session_contact_qp_sparse.py"
-    },
-    {
-      "sha256": "80886d9e63872bea9bb720626ad27fa6107e988e8df3d9726e02bf799f62f73b",
-      "path": "takeover/takeover/session_contact_qp.py"
     },
     {
       "sha256": "2aaade1db76aac030a72cf72ea1f1a3e41b5d83a3938850af43752765e74b9a1",
@@ -229,20 +293,16 @@
       "path": "takeover/takeover/session_waist_guard.py"
     },
     {
-      "sha256": "28c477a2be3139e188c9b8e6e900e1a441eb9d7dc8bbe71319cacf3632cc0371",
-      "path": "takeover/takeover/session.py"
-    },
-    {
       "sha256": "46b580606e39ce6b927391f5bb711efa369100a74fd43856cf04666ed0a60468",
       "path": "takeover/takeover/simulator.py"
     },
     {
-      "sha256": "a180911683cf4207ebab092596e823cabfe18b58e2dbf3c3775cd121b5df1171",
-      "path": "takeover/takeover/standing_release_expert.py"
-    },
-    {
       "sha256": "434d1290152e7dc1e534fa474e288d427107c84c6d2da2c45543d4973c433155",
       "path": "takeover/takeover/standing_release.py"
+    },
+    {
+      "sha256": "a180911683cf4207ebab092596e823cabfe18b58e2dbf3c3775cd121b5df1171",
+      "path": "takeover/takeover/standing_release_expert.py"
     },
     {
       "sha256": "090aa3400c954989d0cfda33f9858f02ea9da4cac2c07032edf4e9f2e2f77c93",
@@ -259,6 +319,290 @@
     {
       "sha256": "6c1e0648be80412b26a52e3908e170013588ee6504b4eff216903055e392c1b5",
       "path": "takeover/takeover/web.py"
+    },
+    {
+      "sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee",
+      "path": "third_party/sonic/LICENSE"
+    },
+    {
+      "sha256": "58c82f77753db54f8a6ca0a8e020e142b015d8587db6cfc442f9a75f2bc444c6",
+      "path": "third_party/sonic/g1/g1_29dof_with_hand.xml"
+    },
+    {
+      "sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+      "path": "third_party/sonic/g1/meshes/head_link.STL"
+    },
+    {
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+      "path": "third_party/sonic/g1/meshes/left_ankle_pitch_link.STL"
+    },
+    {
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+      "path": "third_party/sonic/g1/meshes/left_ankle_roll_link.STL"
+    },
+    {
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+      "path": "third_party/sonic/g1/meshes/left_elbow_link.STL"
+    },
+    {
+      "sha256": "73c8adc6346b900eb6a2ae7159e25dfda1be60cd98affe13536e01ab33a6c1de",
+      "path": "third_party/sonic/g1/meshes/left_elbow_link_merge.STL"
+    },
+    {
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+      "path": "third_party/sonic/g1/meshes/left_hand_index_0_link.STL"
+    },
+    {
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+      "path": "third_party/sonic/g1/meshes/left_hand_index_1_link.STL"
+    },
+    {
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+      "path": "third_party/sonic/g1/meshes/left_hand_middle_0_link.STL"
+    },
+    {
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+      "path": "third_party/sonic/g1/meshes/left_hand_middle_1_link.STL"
+    },
+    {
+      "sha256": "23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004",
+      "path": "third_party/sonic/g1/meshes/left_hand_palm_link.STL"
+    },
+    {
+      "sha256": "a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0",
+      "path": "third_party/sonic/g1/meshes/left_hand_thumb_0_link.STL"
+    },
+    {
+      "sha256": "445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684",
+      "path": "third_party/sonic/g1/meshes/left_hand_thumb_1_link.STL"
+    },
+    {
+      "sha256": "3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5",
+      "path": "third_party/sonic/g1/meshes/left_hand_thumb_2_link.STL"
+    },
+    {
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+      "path": "third_party/sonic/g1/meshes/left_hip_pitch_link.STL"
+    },
+    {
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+      "path": "third_party/sonic/g1/meshes/left_hip_roll_link.STL"
+    },
+    {
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+      "path": "third_party/sonic/g1/meshes/left_hip_yaw_link.STL"
+    },
+    {
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+      "path": "third_party/sonic/g1/meshes/left_knee_link.STL"
+    },
+    {
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+      "path": "third_party/sonic/g1/meshes/left_rubber_hand.STL"
+    },
+    {
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+      "path": "third_party/sonic/g1/meshes/left_shoulder_pitch_link.STL"
+    },
+    {
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+      "path": "third_party/sonic/g1/meshes/left_shoulder_roll_link.STL"
+    },
+    {
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+      "path": "third_party/sonic/g1/meshes/left_shoulder_yaw_link.STL"
+    },
+    {
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+      "path": "third_party/sonic/g1/meshes/left_wrist_pitch_link.STL"
+    },
+    {
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+      "path": "third_party/sonic/g1/meshes/left_wrist_roll_link.STL"
+    },
+    {
+      "sha256": "e81030abd023bd9e4a308ef376d814a2c12d684d8a7670c335bbd5cd7809c909",
+      "path": "third_party/sonic/g1/meshes/left_wrist_roll_rubber_hand.STL"
+    },
+    {
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+      "path": "third_party/sonic/g1/meshes/left_wrist_yaw_link.STL"
+    },
+    {
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+      "path": "third_party/sonic/g1/meshes/logo_link.STL"
+    },
+    {
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+      "path": "third_party/sonic/g1/meshes/pelvis.STL"
+    },
+    {
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+      "path": "third_party/sonic/g1/meshes/pelvis_contour_link.STL"
+    },
+    {
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+      "path": "third_party/sonic/g1/meshes/right_ankle_pitch_link.STL"
+    },
+    {
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+      "path": "third_party/sonic/g1/meshes/right_ankle_roll_link.STL"
+    },
+    {
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+      "path": "third_party/sonic/g1/meshes/right_elbow_link.STL"
+    },
+    {
+      "sha256": "e6def7100e5bbb276c7498c5b7a8c8812f560ca35d6bd09c376ebab93595be7f",
+      "path": "third_party/sonic/g1/meshes/right_elbow_link_merge.STL"
+    },
+    {
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+      "path": "third_party/sonic/g1/meshes/right_hand_index_0_link.STL"
+    },
+    {
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+      "path": "third_party/sonic/g1/meshes/right_hand_index_1_link.STL"
+    },
+    {
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+      "path": "third_party/sonic/g1/meshes/right_hand_middle_0_link.STL"
+    },
+    {
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+      "path": "third_party/sonic/g1/meshes/right_hand_middle_1_link.STL"
+    },
+    {
+      "sha256": "86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9",
+      "path": "third_party/sonic/g1/meshes/right_hand_palm_link.STL"
+    },
+    {
+      "sha256": "544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83",
+      "path": "third_party/sonic/g1/meshes/right_hand_thumb_0_link.STL"
+    },
+    {
+      "sha256": "0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6",
+      "path": "third_party/sonic/g1/meshes/right_hand_thumb_1_link.STL"
+    },
+    {
+      "sha256": "3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45",
+      "path": "third_party/sonic/g1/meshes/right_hand_thumb_2_link.STL"
+    },
+    {
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+      "path": "third_party/sonic/g1/meshes/right_hip_pitch_link.STL"
+    },
+    {
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+      "path": "third_party/sonic/g1/meshes/right_hip_roll_link.STL"
+    },
+    {
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+      "path": "third_party/sonic/g1/meshes/right_hip_yaw_link.STL"
+    },
+    {
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+      "path": "third_party/sonic/g1/meshes/right_knee_link.STL"
+    },
+    {
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+      "path": "third_party/sonic/g1/meshes/right_rubber_hand.STL"
+    },
+    {
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+      "path": "third_party/sonic/g1/meshes/right_shoulder_pitch_link.STL"
+    },
+    {
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+      "path": "third_party/sonic/g1/meshes/right_shoulder_roll_link.STL"
+    },
+    {
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+      "path": "third_party/sonic/g1/meshes/right_shoulder_yaw_link.STL"
+    },
+    {
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+      "path": "third_party/sonic/g1/meshes/right_wrist_pitch_link.STL"
+    },
+    {
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+      "path": "third_party/sonic/g1/meshes/right_wrist_roll_link.STL"
+    },
+    {
+      "sha256": "0729aff1ac4356f9314de13a46906267642e58bc47f0d8a7f17f6590a6242ccf",
+      "path": "third_party/sonic/g1/meshes/right_wrist_roll_rubber_hand.STL"
+    },
+    {
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+      "path": "third_party/sonic/g1/meshes/right_wrist_yaw_link.STL"
+    },
+    {
+      "sha256": "82be7f93e85b3d303a1d1e1847e2c916939bd61c424ed1ebd28691ec33909dd1",
+      "path": "third_party/sonic/g1/meshes/torso_constraint_L_link.STL"
+    },
+    {
+      "sha256": "c10de1effa7ea797ac268006aa2a739036c7e1f326b2012d711ee2c20c5a6e96",
+      "path": "third_party/sonic/g1/meshes/torso_constraint_L_rod_link.STL"
+    },
+    {
+      "sha256": "54ded433a3a0c76027365856fdbd55215643de88846f7d436598a4071e682725",
+      "path": "third_party/sonic/g1/meshes/torso_constraint_R_link.STL"
+    },
+    {
+      "sha256": "cb83fd38a9f06c99e3f301c70f12d94ae770a8f0cf9501f83580a27f908990b4",
+      "path": "third_party/sonic/g1/meshes/torso_constraint_R_rod_link.STL"
+    },
+    {
+      "sha256": "e96d023f0368a4e3450b86ca5d4f10227d8141156a373e7da8cb3c93266523e0",
+      "path": "third_party/sonic/g1/meshes/torso_link.STL"
+    },
+    {
+      "sha256": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723",
+      "path": "third_party/sonic/g1/meshes/torso_link_rev_1_0.STL"
+    },
+    {
+      "sha256": "8ebafdcb4de6871113f0ca2c356618d6e46b1d50f6c0bf9e37f47b9d8e100d99",
+      "path": "third_party/sonic/g1/meshes/waist_constraint_L.STL"
+    },
+    {
+      "sha256": "791902a291ffbd35ab97383b7b44ea5d975de7c80eef838797c970790b382ca9",
+      "path": "third_party/sonic/g1/meshes/waist_constraint_R.STL"
+    },
+    {
+      "sha256": "34f0aa73f41131230be4d25876c944fdf6c24d62553f199ff8b980c15e8913df",
+      "path": "third_party/sonic/g1/meshes/waist_roll_link.STL"
+    },
+    {
+      "sha256": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97",
+      "path": "third_party/sonic/g1/meshes/waist_roll_link_rev_1_0.STL"
+    },
+    {
+      "sha256": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a",
+      "path": "third_party/sonic/g1/meshes/waist_support_link.STL"
+    },
+    {
+      "sha256": "2883f20e03f09b669b5b4ce10677ee6b5191c0934b584d7cbaef2d0662856ffb",
+      "path": "third_party/sonic/g1/meshes/waist_yaw_link.STL"
+    },
+    {
+      "sha256": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c",
+      "path": "third_party/sonic/g1/meshes/waist_yaw_link_rev_1_0.STL"
+    },
+    {
+      "sha256": "274e7b3755dc1eedcf210af54d1c97749f31457d77ae2c499ec234e804065b21",
+      "path": "third_party/sonic/g1/scene_43dof.xml"
+    },
+    {
+      "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+      "path": "third_party/sonic/policy/release/model_decoder.onnx"
+    },
+    {
+      "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+      "path": "third_party/sonic/policy/release/model_encoder.onnx"
+    },
+    {
+      "sha256": "466d05947c78af6c76388adfb86e3a2a77b2a1d921a64883ed3d085ebf58de1b",
+      "path": "third_party/sonic/policy/release/observation_config.yaml"
     },
     {
       "sha256": "31094e0227885360873a6e92f90ec14baccd9f0089b1cda84f4d7c3a8d585abe",
@@ -297,8 +641,20 @@
       "path": "tools/setup_python.py"
     },
     {
-      "sha256": "bb6118bc3c400b27273ad82de1d631790fe57954c208a1968ce1ee17e528a0db",
+      "sha256": "c184e8957f0447a59851e838e5bb491fa3d3881bfa826c435931af71fca5ff2e",
       "path": "tools/verify_package.py"
+    },
+    {
+      "sha256": "f08e4a7f86e03f38f9376d35b362ac6b2c904c9ec0579b26359b2a16430e9bcf",
+      "path": "workspace/sonic_human_retarget_gaitqp_session_worker.py"
+    },
+    {
+      "sha256": "2a45d2adde222c3fc894a62a2fa815ca06fd0d0239d38a8cf23af1a776d62b28",
+      "path": "workspace/sonic_human_retarget_session_worker.py"
+    },
+    {
+      "sha256": "e73a3a23e03612636b80f82d8f52f652f0c83fe27492869b303614976ba4c757",
+      "path": "workspace/sonic_locomotion_session_worker.py"
     }
   ]
 }

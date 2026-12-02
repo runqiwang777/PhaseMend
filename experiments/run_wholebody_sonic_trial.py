@@ -187,8 +187,8 @@ def main():
                             'human_reference' if RUN_MODE == 'human_reference' else 'stationary'),
         'motion_overlay_gain': OVERLAY_GAIN if RUN_MODE == 'gait_residual' else 1.0,
         'gait_speed_scale': GAIT_SPEED_SCALE if RUN_MODE == 'gait_residual' else None,
-        'pose_file': str(R / 'human_motion/data/cmu13_30/human_skeleton_candidate.npz'),
-        'record': str(R / 'human_motion/data/cmu13_30/human_skeleton_candidate.npz'),
+        'pose_file': str(R / 'configs/pose_B_balanced_2cm.json'),
+        'record': str(R / 'data/human/human_skeleton_candidate.npz'),
         'preflight_directory': str(PRE), 'playback_slowdown': SLOWDOWN,
         'playback_trigger_file': str(O / 'human_reference.start'),
     }

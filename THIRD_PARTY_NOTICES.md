@@ -10,4 +10,6 @@
 - 真人样例来自 BEHAVE：<https://virtualhumans.mpi-inf.mpg.de/behave/>，许可说明：<https://virtualhumans.mpi-inf.mpg.de/behave/license.html>。本包只附三组派生动作输入、已遮脸预览及来源说明，不附原始 RGB 视频。用于课题组非商业研究复现，后续使用遵循源数据条件。
 - NVIDIA TensorRT / CUDA SDK 不随包分发；`tools/fetch_sdk.py` 按固定的官方 URL 和 SHA256 下载。使用这些组件仍适用 NVIDIA 的条款。
 
-本包不包含原电脑的 Python 虚拟环境、TensorRT GPU 缓存、运行日志、账号或凭据。
+本包包含一组已脱敏的本地实验输入、结果、视频、G1 模型和 SONIC ONNX 权重，来源及适用许可见上文和 repro/local_trial_20261123.md；不包含原电脑的 Python 虚拟环境、TensorRT GPU 缓存、完整物理 sim.jsonl 日志、账号或凭据。
+
+third_party/sonic/LICENSE 保留 SONIC 上游完整许可证；third_party/sonic/policy/release/ 的权重遵循其中 NVIDIA Open Model License，third_party/sonic/g1/ 模型资产保留原来源声明。SONIC 源码仍按 repro/README.md 固定上游提交获取。

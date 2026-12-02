@@ -4,7 +4,7 @@
 
 This repository contains first-party controller/adapter code, offline replay entry points, setup scripts, and a converter for the CMU ASF/AMC source motion. The latest experiment is exploratory: SONIC initializes the G1 simulation and a separate contact-phase inverse-dynamics QP follows prerecorded motion. This is not live camera-to-robot tracking or proof of complete human/robot alignment.
 
-A clean end-to-end replay has **not** passed. The repository includes the CMU converter and a parameterized whole-body kinematic preflight with a generic G1 standing anchor. The converter was previously checked against the reviewed CMU 13_30 candidate (2,465 frames at 120 Hz; maximum numeric difference below `5e-15`). The preflight and clean SONIC replay have not yet passed in a clean Linux environment; generated motion/reference files are intentionally omitted and must be recreated locally.
+A clean end-to-end replay has not passed. The exact local reference, preflight output, session workers, G1 model, SONIC ONNX weights and one completed trial are now included. See [local trial record](local_trial_20261123.md) for provenance, limits and the parameter-equivalent command. The original shell-history command was not recorded.
 
 ## External requirements and licenses
 
@@ -70,7 +70,7 @@ python3.10 experiments/preflight_human_motion.py \
   --playback-slowdown 9.0 --max-nfev 500
 ```
 
-The `.gitignore` excludes the generated reference and raw motion. Save the command output and SHA256 locally for a reproducibility report. Until this command passes on a clean Linux setup, the generated robot reference is not a verified artifact.
+The checked-in reference and preflight report are local trial artifacts. Their provenance and hashes are in the [local trial record](local_trial_20261123.md). A clean Linux regeneration and replay remain unverified.
 
 ## Build and environment check
 
@@ -88,17 +88,19 @@ PHASEMEND_PYTHON="$SIM_PY" ./takeover/run.sh doctor
 
 ## Offline replay
 
-Once the missing `data/reference/joint_reference_candidate.npz` and its `preflight.json` can be reproducibly generated, the simulation-only replay entry point is:
+With the included local reference and preflight report, the simulation-only replay entry point is:
 
 ```bash
 export PHASEMEND_WORKSPACE="$PWD/workspace"
 export PHASEMEND_REFERENCE_DIR="$PWD/data/reference"
 export PHASEMEND_CONTACT_QP_GAIT=1
+export PHASEMEND_ARM_SCALE=0.12
+export PHASEMEND_SWING_HEIGHT_GAIN=2.0
 export PHASEMEND_PYTHON="$HOME/.cache/phasemend/venvs/sim/bin/python"
 export PYTHONPATH="takeover:human_motion/scripts${PYTHONPATH:+:$PYTHONPATH}"
 export MUJOCO_GL=egl
 "$PHASEMEND_PYTHON" experiments/run_wholebody_sonic_trial.py \
-  0.10 9 0.70 0.15 0.02 human_reference 1.0 reproduction 1.0
+  0.10 9 0.70 0.15 0.02 human_reference 1.0 swinggain200_simclock_20261123 1.0
 ```
 
 This does not enable real-robot transport. Preserve the command, generated run folder, logs, metrics, and input SHA256 for any reproduction report.
@@ -111,8 +113,8 @@ This does not enable real-robot transport. Preserve the command, generated run f
 4. The replay completes without timeout, frozen target, initialization failure, or safety abort; compare output metrics with the stage report.
 5. Repeat successfully from a second clean checkout.
 
-Until all criteria pass, status is **CMU source conversion verified; retargeting and end-to-end replay unverified**.
+Until all criteria pass, status is: local artifacts packaged and source conversion checked; clean Linux controller build and end-to-end replay unverified.
 
 ## Privacy
 
-Do not commit `takeover/runtime.json`, user environment reports, raw motion datasets, model binaries, or run outputs. `.gitignore` excludes machine-local configuration and generated data. Current text files were scanned for local account names and workstation paths. Binary Office metadata and historical commits/PR references remain a separate audit scope; privacy cleanup is incomplete until they are reviewed and resolved.
+Do not commit personal runtime configuration, machine-specific environment reports, private raw motion, secrets or unreviewed run outputs. This package intentionally includes one reviewed local trial and SONIC model assets with upstream license.
