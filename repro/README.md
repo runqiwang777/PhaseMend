@@ -4,7 +4,7 @@
 
 This repository contains first-party controller/adapter code, offline replay entry points, setup scripts, and a converter for the CMU ASF/AMC source motion. The latest experiment is exploratory: SONIC initializes the G1 simulation and a separate contact-phase inverse-dynamics QP follows prerecorded motion. This is not live camera-to-robot tracking or proof of complete human/robot alignment.
 
-A clean end-to-end replay has **not** passed. The source motion converter is verified; the downstream human-to-G1 reference preparation and clean SONIC replay remain open.
+A clean end-to-end replay has **not** passed. The repository includes the CMU converter and a parameterized whole-body kinematic preflight with a generic G1 standing anchor. The converter was previously checked against the reviewed CMU 13_30 candidate (2,465 frames at 120 Hz; maximum numeric difference below `5e-15`). The preflight and clean SONIC replay have not yet passed in a clean Linux environment; generated motion/reference files are intentionally omitted and must be recreated locally.
 
 ## External requirements and licenses
 
@@ -51,6 +51,26 @@ sha256sum human_motion/data/cmu13_30/human_skeleton_candidate.npz \
 ```
 
 This converter was run on CMU 13_30: it generated 2,465 frames at 120 Hz. Positions, rotations, joint names, edges, and knee channels match the reviewed source candidate to floating-point precision (maximum numeric difference below `5e-15`). This validates source conversion only. The downstream motion-to-robot retargeting command and its acceptance checks are not yet published as a verified clean-room workflow.
+
+## Human-to-G1 kinematic preflight
+
+After converting CMU motion, generate the robot reference locally. The preflight checks joint limits, planted feet, torso orientation, lower-body segment directions, arm targets, and self-collision; it does not command the robot or prove dynamic stability.
+
+```bash
+python3.10 experiments/preflight_human_motion.py \
+  --motion human_motion/data/cmu13_30/human_skeleton_candidate.npz \
+  --anchor-config configs/g1_reference_anchor.json \
+  --output data/reference \
+  --lower-scale 0.10 --arm-grid 0.12 \
+  --arm-scale-left 0.12 --arm-scale-right 0.10 \
+  --feet-scale 0.10 --torso-scale 0.10 --root-scale 0.10 \
+  --root-slack-limit-m 0.05 --foot-position-tolerance-m 0.003 \
+  --foot-orientation-tolerance-deg 3 \
+  --start-time 9.25 --end-time 13.25 \
+  --playback-slowdown 9.0 --max-nfev 500
+```
+
+The `.gitignore` excludes the generated reference and raw motion. Save the command output and SHA256 locally for a reproducibility report. Until this command passes on a clean Linux setup, the generated robot reference is not a verified artifact.
 
 ## Build and environment check
 
