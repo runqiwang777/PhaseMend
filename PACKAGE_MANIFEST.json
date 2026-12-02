@@ -1,0 +1,304 @@
+{
+  "files": [
+    {
+      "sha256": "8c322d8d69e43717d90f5ad75ce01cd1a38418101ded3d9facc156f9f8e43807",
+      "path": ".gitignore"
+    },
+    {
+      "sha256": "84326f28f9fe20625dfaaffe0826cac205675f218c0e06468c519648d4bde712",
+      "path": "LICENSE"
+    },
+    {
+      "sha256": "c0114fc7fa15cb9fce333b0774eb1582f7ae1c889b8442acbebdadbdf4684d1b",
+      "path": "README.md"
+    },
+    {
+      "sha256": "ec8596694210a07678c38878e3e64e039ce76bda1a4bf6759501246b6137fd48",
+      "path": "requirements-sim.lock.txt"
+    },
+    {
+      "sha256": "678814b3f769b74d716adb250099e0f319397d63f5c1211c57375b68db8a6be7",
+      "path": "THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "sha256": "47c9e6f5fe93ab42d36e4ea12b4202e473d2c22e46e225b35041dbd77a40a16c",
+      "path": "configs/g1_reference_anchor.json"
+    },
+    {
+      "sha256": "bb5ea3f4a9a5f1381ebe6883f5bc9a1023d3b8d0c5b3d4ab88594293e748ef3f",
+      "path": "docs/w1-feasibility.md"
+    },
+    {
+      "sha256": "0cfbde3e9b0c785601bca36b85e5167da651c4bc15a8c5220c3ba5a38b3581d1",
+      "path": "docs/weekly-plan.md"
+    },
+    {
+      "sha256": "e380f0edc5ca9a0de93f46759380fac2ca0a734b5f30fc981fc8d0d6dac69d2d",
+      "path": "evidence/2026-11-24/experiment-sanitized.json"
+    },
+    {
+      "sha256": "c74692d0a3f6f329225b5e54f1e7abbf6d9fb477cb524079a91977aae44d29dc",
+      "path": "evidence/2026-11-24/review.json"
+    },
+    {
+      "sha256": "65d74b3a225b39fc3ecedefbdd8cd7650d645868d9f42e06bcdb4ee25ccc12c7",
+      "path": "evidence/2026-11-24/session-result-sanitized.json"
+    },
+    {
+      "sha256": "134de7123262bd7c557aa839bcf8d6ace3f56014e73c0f645b6f6672859d5d9e",
+      "path": "experiments/preflight_human_motion.py"
+    },
+    {
+      "sha256": "68f3a5032e633dcd62ec86ca68e6dcc97063e211e13a58bed0dfe40196be2a19",
+      "path": "experiments/range_contact_qp_gait.py"
+    },
+    {
+      "sha256": "7e419b5036832953ab9945fcfda5e709d406cfc6337d06e020f209d6aed83b3f",
+      "path": "experiments/render_contact_qp_clock_trial.py"
+    },
+    {
+      "sha256": "2f285cec30d3bbe460cfebe9018a9f4871c4d94ac6759c9d96cbd88f155333b3",
+      "path": "experiments/run_wholebody_sonic_trial.py"
+    },
+    {
+      "sha256": "a3fa0c0accd599f21af25f7bf3f3cf8127d2d328da5a5f56ecf1305f108d476a",
+      "path": "experiments/sonic_human_retarget_gaitqp_session_worker.py"
+    },
+    {
+      "sha256": "97654fd0bc5cb633cde6589abfb890c844c8325c16eba513c7c051a3c48246c7",
+      "path": "human_motion/requirements.lock.txt"
+    },
+    {
+      "sha256": "b1bf1bd60e714fa22bbf67d75fe960bfc965ed59305a684ee009d3050b014b1b",
+      "path": "human_motion/scripts/parameter_adapter.py"
+    },
+    {
+      "sha256": "e6ff4473cdd555945deb6c9e3bacc9a0519877d69f1b564f473a58f7915a7af4",
+      "path": "human_motion/scripts/reliable_control_api.py"
+    },
+    {
+      "sha256": "4f3ac9f6c44df63b3a29cd2d559e2cd9c9fbb914181378ceaea24b85180fd989",
+      "path": "human_motion/scripts/retarget.py"
+    },
+    {
+      "sha256": "88a0dc2fab2a6df1fa1ea4b9dfe76c8b3cb4ca132eb37f43ff3c913cfbc382b8",
+      "path": "human_motion/scripts/safe_reference_editor.py"
+    },
+    {
+      "sha256": "5d356c3f9d19990c9c6fdef3ffe0290234a5f88160d07d4db0a7ccb05c2c1ec9",
+      "path": "media/2026-11-24/human-to-sonic-wholebody-10pct-mid.png"
+    },
+    {
+      "sha256": "5065ab4dd4a773e74bae2714420aace6fd6c7ffac48915e5c0f63423aa6463d3",
+      "path": "media/2026-11-24/human-to-sonic-wholebody-10pct.mp4"
+    },
+    {
+      "sha256": "101a85c87691f171fdba9dc38f7a3b87a0148f34dcdcf417f248394310476fb1",
+      "path": "presentations/2026-11-20/PhaseMend-glossary.docx"
+    },
+    {
+      "sha256": "4e907f9de7dde2386adaf316d9ac07d83d80c693905f066698a6c6172bff0cb8",
+      "path": "reports/2026-11-19/ab-endurance-conclusion.md"
+    },
+    {
+      "sha256": "9f4ee25f2bd693d55aab5afb0c3886f7af2a73b99e55806132315beb874c2ef0",
+      "path": "reports/2026-11-19/coordination-milestone.md"
+    },
+    {
+      "sha256": "37892c6ac3e9c4ae6268f7223b1d9fe0f49f3de5d36ed75fdf8b82df40f7564a",
+      "path": "reports/2026-11-24/wholebody-alignment-stage.md"
+    },
+    {
+      "sha256": "c37717cac311a152af8c7a5f1e351c0475b53e9a18e35eecc5083938dd53f6f1",
+      "path": "repro/README.md"
+    },
+    {
+      "sha256": "6d1685540277e140537053fba6f296681522dcc4d3c9553864a18e586a7ce6de",
+      "path": "takeover/run.sh"
+    },
+    {
+      "sha256": "2bcaf2076f7c757a994c3139714164832c10f5cce7361c52a23365d765ac244e",
+      "path": "takeover/takeover/__init__.py"
+    },
+    {
+      "sha256": "9b46ec84e7e914258384771dcaa30cb25c16f4d6bc9d6c93efb81fe05e01cf97",
+      "path": "takeover/takeover/__main__.py"
+    },
+    {
+      "sha256": "44b5c3348bf51d5272e672678f89a93a3a4aaabb330d9e782ea8d556bf205c11",
+      "path": "takeover/takeover/analyze.py"
+    },
+    {
+      "sha256": "2403b2f37d8f7dadfe0d935dd1022155ac48222f4ab01941a3e7e5e25b8ad287",
+      "path": "takeover/takeover/capture.py"
+    },
+    {
+      "sha256": "708081a0cb91235b1bf3a675bfb89de1e9fb4706727cd706d1bcd7ee6fbe304e",
+      "path": "takeover/takeover/dashboard.html"
+    },
+    {
+      "sha256": "386fe3e894fc72c770d7e0898b42d2b08c32b3b3ab95a4ea3fc8ead51cecb06f",
+      "path": "takeover/takeover/delivery_guard_expert.py"
+    },
+    {
+      "sha256": "8d76f2e3709da1952313ff032f71b87162fdd4e2487e444ed05eb1bc0104f0f7",
+      "path": "takeover/takeover/doctor.py"
+    },
+    {
+      "sha256": "0f774afd926ddc58884bce8fad0c3b1daf5933eafe147375488ef46783b7311e",
+      "path": "takeover/takeover/editor.py"
+    },
+    {
+      "sha256": "a6ffb9297b948dda7a5e04ae39b6b9d56fff3dfc5219c4f6850cf4f8acf3d260",
+      "path": "takeover/takeover/motion.py"
+    },
+    {
+      "sha256": "85ad559fb6bf65df07fbaecd095c6b67d9ed7fc5553fe60b8fdebe111c8ad796",
+      "path": "takeover/takeover/protocol.py"
+    },
+    {
+      "sha256": "68f3a5032e633dcd62ec86ca68e6dcc97063e211e13a58bed0dfe40196be2a19",
+      "path": "takeover/takeover/range_contact_qp_gait.py"
+    },
+    {
+      "sha256": "3d0bfee771bf7b30d8ecc7f891605fb9d24fecb189a99a4b82f37be22b0f9cae",
+      "path": "takeover/takeover/range_contact_qp_owned.py"
+    },
+    {
+      "sha256": "30a7a05a6508edac9663a49cbee3b9a1368a687bce943f36195582db6930ffd9",
+      "path": "takeover/takeover/range_contact_qp_sparse.py"
+    },
+    {
+      "sha256": "94badeeb3125a36447fe9e7a2e573c41a14e14d7826ea88f977d83c60bc0fc20",
+      "path": "takeover/takeover/range_contact_qp.py"
+    },
+    {
+      "sha256": "55505901b5b79e7c359e458ce200c26e386bdb023676b4c81783ac092862b8d5",
+      "path": "takeover/takeover/range_impedance.py"
+    },
+    {
+      "sha256": "d4d3795d5362dd937cad2c5fdba38f37e3e43e2bf3d4fd169c8c7c55b577d8de",
+      "path": "takeover/takeover/range_simulator.py"
+    },
+    {
+      "sha256": "a7b737b713fb372569db276f20cde66c897e36164eaf57cb6b52ef098f142c42",
+      "path": "takeover/takeover/range_waist_guard.py"
+    },
+    {
+      "sha256": "b2e84e491dca12f7b4b8add6fd1ed4baeca96256f60e3c59c3fc5c996a594b13",
+      "path": "takeover/takeover/reliable_web.py"
+    },
+    {
+      "sha256": "6f400db50336e4203b0ce2f4b3f7e21f5b8b904e30b4139f5685580bbb53f530",
+      "path": "takeover/takeover/runtime.py"
+    },
+    {
+      "sha256": "b7d435d45b314ba11079419da7307da452b630162aac01b7c2eb1c6471134a64",
+      "path": "takeover/takeover/session_contact_qp_owned.py"
+    },
+    {
+      "sha256": "9da12ed835002fbdc0abb9ecff63402c32a7545e54005a9b88fea0566bf0d024",
+      "path": "takeover/takeover/session_contact_qp_sparse.py"
+    },
+    {
+      "sha256": "80886d9e63872bea9bb720626ad27fa6107e988e8df3d9726e02bf799f62f73b",
+      "path": "takeover/takeover/session_contact_qp.py"
+    },
+    {
+      "sha256": "2aaade1db76aac030a72cf72ea1f1a3e41b5d83a3938850af43752765e74b9a1",
+      "path": "takeover/takeover/session_d7.py"
+    },
+    {
+      "sha256": "656d6a6ce2c16e7647e45612e4a4b4f312fe74c921749bebb79eeed5333d08be",
+      "path": "takeover/takeover/session_expert.py"
+    },
+    {
+      "sha256": "79aa8f6e431d566654f0ac5281f58afcb700950cc22954df2050a5c2bd6c5742",
+      "path": "takeover/takeover/session_range_impedance.py"
+    },
+    {
+      "sha256": "66ee2ee1134299333d5031160f19be05191ae4629afd0aa2c136a0e90408d252",
+      "path": "takeover/takeover/session_reliable.py"
+    },
+    {
+      "sha256": "a1e7be9d6ac79537883ae74ecbc30fb0d668b1d42ad47ce3d66dfd4de68d052c",
+      "path": "takeover/takeover/session_staged_standing.py"
+    },
+    {
+      "sha256": "f3e2e595965c5d3f22917fe05dc5c3b6a895cdc4819379d767508bdb739d3de4",
+      "path": "takeover/takeover/session_waist_guard.py"
+    },
+    {
+      "sha256": "28c477a2be3139e188c9b8e6e900e1a441eb9d7dc8bbe71319cacf3632cc0371",
+      "path": "takeover/takeover/session.py"
+    },
+    {
+      "sha256": "46b580606e39ce6b927391f5bb711efa369100a74fd43856cf04666ed0a60468",
+      "path": "takeover/takeover/simulator.py"
+    },
+    {
+      "sha256": "a180911683cf4207ebab092596e823cabfe18b58e2dbf3c3775cd121b5df1171",
+      "path": "takeover/takeover/standing_release_expert.py"
+    },
+    {
+      "sha256": "434d1290152e7dc1e534fa474e288d427107c84c6d2da2c45543d4973c433155",
+      "path": "takeover/takeover/standing_release.py"
+    },
+    {
+      "sha256": "090aa3400c954989d0cfda33f9858f02ea9da4cac2c07032edf4e9f2e2f77c93",
+      "path": "takeover/takeover/state_mailbox.py"
+    },
+    {
+      "sha256": "9c8af0739094ddb653521f1da7d30f31f18ff66c1756658583031ac7ed4c7032",
+      "path": "takeover/takeover/stream_clock_d7.py"
+    },
+    {
+      "sha256": "1fd03c60f9319b94451307f149aeed59f52e004f9f7664b23158008282270aee",
+      "path": "takeover/takeover/viewer.py"
+    },
+    {
+      "sha256": "6c1e0648be80412b26a52e3908e170013588ee6504b4eff216903055e392c1b5",
+      "path": "takeover/takeover/web.py"
+    },
+    {
+      "sha256": "31094e0227885360873a6e92f90ec14baccd9f0089b1cda84f4d7c3a8d585abe",
+      "path": "tools/build_controller.py"
+    },
+    {
+      "sha256": "2c3723c8e349d9ebb47e1d3580f1ce314f1c3bb7cdeb3d84c60431974e7ab301",
+      "path": "tools/check_environment.py"
+    },
+    {
+      "sha256": "2131ef5d39f5c51f9e01629ef1c9c37cd0f47f604fed9d976903134d82925b9f",
+      "path": "tools/configure.py"
+    },
+    {
+      "sha256": "dfb29f1b40cc1982b66131d721aff2c30c417bd972550d4bc67588c6e8996ee8",
+      "path": "tools/fetch_sdk.py"
+    },
+    {
+      "sha256": "9c6ac38345bc837d653df12550d4047df55995ae7087a205fee70809c8b2ebd6",
+      "path": "tools/native_packages.json"
+    },
+    {
+      "sha256": "4bc668eae72cc76e75008f53083df195cd1cc1dcac03d2d2421510ef4af410c8",
+      "path": "tools/phase_mend_project_network.py"
+    },
+    {
+      "sha256": "a569c79fd62863360e2e514df98dd4696b851012b9999a732aa97d496f70851f",
+      "path": "tools/prepare_cmu_motion.py"
+    },
+    {
+      "sha256": "f8ab2d8aa1ca0970cc862e20728ae94f3840442e3eb4babfa1fb92ca6cb4e023",
+      "path": "tools/sdk_packages.json"
+    },
+    {
+      "sha256": "a4a844443289fca2e7499fe14a6487f27c1847cbc71128a2da0fc7e8cd5699db",
+      "path": "tools/setup_python.py"
+    },
+    {
+      "sha256": "bb6118bc3c400b27273ad82de1d631790fe57954c208a1968ce1ee17e528a0db",
+      "path": "tools/verify_package.py"
+    }
+  ]
+}
