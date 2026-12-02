@@ -1,0 +1,27 @@
+{
+  "id": "human_gait_fullbody_retarget_l100_aL120_R100_human_reference",
+  "group": "full_body",
+  "pose": "B_balanced_2cm",
+  "repetition": 1,
+  "comparison_method": "wholebody_contact_phase_kinematic_retarget",
+  "source": "CMU 13_30 prerecorded motion; 9.250–13.250 s; 9x slowed; 50Hz operator updates; mode=human_reference",
+  "motion_scale": 0.1,
+  "part_motion_scales": {
+    "lower": 0.1,
+    "arms": 0.12,
+    "arms_left": 0.12,
+    "arms_right": 0.1,
+    "torso": 0.1,
+    "root": 0.1,
+    "feet": 0.1
+  },
+  "operator_update_hz": 50.0,
+  "controller_mode": "human_reference",
+  "motion_overlay_gain": 1.0,
+  "gait_speed_scale": null,
+  "pose_file": "configs/pose_B_balanced_2cm.json",
+  "record": "data/human/human_skeleton_candidate.npz",
+  "preflight_directory": "data/reference",
+  "playback_slowdown": 9.0,
+  "playback_trigger_file": "evidence/2026-11-23/wholebody_sonic_trial_20261122_scale0100_slow9x_rate50hz_humanref_swinggain200_simclock_20261123_contactqpgait/human_reference.start"
+}

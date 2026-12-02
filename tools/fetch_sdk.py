@@ -42,6 +42,10 @@ def main():
     staging.mkdir(parents=True, exist_ok=True)
     for entry in packages:
         path = a.cache_dir / Path(entry['Filename']).name
+        marker = staging / ('.' + entry['Package'] + '-' + entry['Version'] + '.extracted')
+        if marker.exists():
+            print('已解包：', entry['Package'], flush=True)
+            continue
         valid = path.exists() and path.stat().st_size == int(entry['Size']) and digest(path) == entry['SHA256']
         if not valid:
             # A failed/partial transfer is resumable; never execute downloaded content.
@@ -56,6 +60,7 @@ def main():
             partial.replace(path)
         print('已校验：', entry['Package'], flush=True)
         subprocess.run(['dpkg-deb', '-x', str(path), str(staging)], check=True)
+        marker.touch()
     trt = sdk_dir / 'TensorRT-10.13.0.35'
     trt.mkdir(parents=True, exist_ok=True)
     for name, target in [('include', staging / 'usr/include/x86_64-linux-gnu'),
@@ -67,8 +72,9 @@ def main():
         link = trt / 'lib' / f'lib{name}.so'
         if not link.exists() and not link.is_symlink():
             link.symlink_to(f'lib{name}.so.10')
-    print('SDK 已解压在项目 .runtime 下，未安装系统驱动或修改系统 CUDA。')
+    print(f'SDK 已解压在 {sdk_dir}；未安装系统驱动或修改系统 CUDA。')
 
 
 if __name__ == '__main__':
     main()
+

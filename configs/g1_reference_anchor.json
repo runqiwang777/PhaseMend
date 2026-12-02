@@ -1,0 +1,24 @@
+{
+  "description": "Reviewed G1 standing reference and measured non-reference hand pose used by the offline kinematic preflight.",
+  "units": {
+    "joint_positions": "radians",
+    "joint_order": "PhaseMend ParameterAdapter named G1 order (29 joints)",
+    "hand_positions": "radians"
+  },
+  "reference_anchor_q": [
+    -0.14464671060210554, 0.03949379615731423, 0.13965556018766345, 0.5278076485432452,
+    -0.34659700066442384, 0.025424077638408125, -0.1341705085381492, -0.09663798065302481,
+    -0.2761787214041615, 0.5527141688299184, -0.4136881793985774, 0.04492567058586963,
+    -0.064733, 0.003075, 0.163664, -0.24446099999999998, 0.261398, -0.72018,
+    1.164596, 0.100885, 0.590095, -0.053232, -0.334835, -0.155024, 0.523527,
+    1.376074, -0.03781, 0.012106, 0.057681
+  ],
+  "measured_nonreference_hand_qpos": [
+    -0.0016143932459799348, 0.018942806470908274, 1.7453543463416814, -1.5487008666936857,
+    -1.745359158347633, -1.5524760989805246, -1.7453592363503125, -0.000578956091859812,
+    -0.013640924435608862, -1.7453543276228314, 1.5524682052604268, 1.7453590787115236,
+    1.5491543782379933, 1.7453590099651042
+  ],
+  "provenance": "Values copied from the reviewed baseline experiment anchor; they are a generic robot reference, not user or workstation metadata."
+}
+

@@ -13,7 +13,7 @@ The experiment used prerecorded motion and locally installed SONIC/TensorRT asse
 
 ## Reproduction
 
-- Start with [repro/README.md](repro/README.md) for pinned upstream source, environment requirements, and the currently missing artifacts.
+- Start with [repro/README.md](repro/README.md) for pinned setup and [the local trial record](repro/local_trial_20261123.md) for the included reference, model assets, command, and results.
 - Review [weekly plan](docs/weekly-plan.md) and [stage report](reports/2026-11-24/wholebody-alignment-stage.md).
 
 ## Privacy

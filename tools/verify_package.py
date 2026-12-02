@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    entries = json.loads((ROOT / 'PACKAGE_MANIFEST.json').read_text())['files']
+    entries = json.loads((ROOT / 'PACKAGE_MANIFEST.json').read_text(encoding='utf-8'))['files']
     bad = []
     for entry in entries:
         path = ROOT / entry['path']
