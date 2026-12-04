@@ -1,6 +1,7 @@
 # Machine-local SDKs, downloaded vendor code and generated runtime configuration
 .runtime/
 takeover/vendor/
+takeover/reference/
 takeover/runtime.json
 environment_report.json
 # Reference motion and run outputs may contain licensed or personal data
@@ -11,3 +12,8 @@ outputs/
 *.engine
 *.npz
 *.bag
+
+# Local sessions and Python bytecode
+takeover/runs/
+takeover/.session.lock
+__pycache__/

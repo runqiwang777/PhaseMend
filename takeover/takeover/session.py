@@ -353,7 +353,7 @@ class Session:
                           '启动 MuJoCo 显示（与物理/通信隔离）…', 30)
         policy = self.vendor / 'gear_sonic_deploy/policy/release'
         reference = Path(self.cfg['reference']).parent
-        argv = [str(self.vendor/'gear_sonic_deploy/target/release/g1_deploy_onnx_ref'), 'lo',
+        argv = [str(self.vendor/'gear_sonic_deploy/target/release/g1_deploy_onnx_ref'), self.env['PHASEMEND_DDS_INTERFACE'],
                 str(policy/'model_decoder.onnx'), str(reference), '--obs-config', str(policy/'observation_config.yaml'),
                 '--encoder-file', str(policy/'model_encoder.onnx'), '--disable-crc-check',
                 '--input-type', 'zmq', '--output-type', 'zmq', '--zmq-host', 'localhost',

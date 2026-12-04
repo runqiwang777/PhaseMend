@@ -84,7 +84,7 @@ def main():
     base_sim.DefaultEnv.check_fall = check_fall
     base_sim.DefaultEnv.sim_step = step
     # Physics always has no window: no viewer.sync(), GUI lock, or is_running() on this path.
-    sys.argv = ['run_sim_loop.py', '--interface', 'lo', '--no-enable-onscreen']
+    sys.argv = ['run_sim_loop.py', '--interface', os.environ.get('PHASEMEND_DDS_INTERFACE', 'lo'), '--no-enable-onscreen']
     try:
         runpy.run_module('gear_sonic.scripts.run_sim_loop', run_name='__main__')
     finally:
