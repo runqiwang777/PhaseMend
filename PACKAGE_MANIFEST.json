@@ -5,7 +5,7 @@
       "path": ".gitattributes"
     },
     {
-      "sha256": "8c322d8d69e43717d90f5ad75ce01cd1a38418101ded3d9facc156f9f8e43807",
+      "sha256": "1afe8ae9029b89a6ae8c278ab233db15d1c9915d631449b0497c7864c5d0968e",
       "path": ".gitignore"
     },
     {
@@ -161,7 +161,7 @@
       "path": "reports/2026-11-24/wholebody-alignment-stage.md"
     },
     {
-      "sha256": "8c712adb23a17ee9008e6b4f9c73f265715aaa854ecbe170c2fa2b95283b1358",
+      "sha256": "81a3f757c310c8f0fa45a79a00d6753d8484d527f00ceb4e43dcbc95b42db915",
       "path": "repro/README.md"
     },
     {
@@ -249,11 +249,11 @@
       "path": "takeover/takeover/reliable_web.py"
     },
     {
-      "sha256": "6f400db50336e4203b0ce2f4b3f7e21f5b8b904e30b4139f5685580bbb53f530",
+      "sha256": "9d9b54085f8cde1029bf78a7c39f7a962a48f063481bc60833b9833ab30a4793",
       "path": "takeover/takeover/runtime.py"
     },
     {
-      "sha256": "28c477a2be3139e188c9b8e6e900e1a441eb9d7dc8bbe71319cacf3632cc0371",
+      "sha256": "f8474ec6d635cf50e20eb21d2e4af9f1bc0e766ad50ab26c26ade4ad5c7bef12",
       "path": "takeover/takeover/session.py"
     },
     {
@@ -293,7 +293,7 @@
       "path": "takeover/takeover/session_waist_guard.py"
     },
     {
-      "sha256": "46b580606e39ce6b927391f5bb711efa369100a74fd43856cf04666ed0a60468",
+      "sha256": "f0281ca1ecad3495fe7e389fb537d87fab9bb4c5c8d0c3a85404d611922debb9",
       "path": "takeover/takeover/simulator.py"
     },
     {
@@ -613,7 +613,7 @@
       "path": "tools/check_environment.py"
     },
     {
-      "sha256": "2131ef5d39f5c51f9e01629ef1c9c37cd0f47f604fed9d976903134d82925b9f",
+      "sha256": "50225f887d232a16c1f64d41e287ca2422d74b056e02b039779a7e7809086c39",
       "path": "tools/configure.py"
     },
     {

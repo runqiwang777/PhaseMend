@@ -18,6 +18,24 @@ def config():
     return c
 
 
+def dds_interface():
+    requested = os.environ.get('PHASEMEND_DDS_INTERFACE')
+    devices = Path('/sys/class/net')
+    if requested:
+        if not (devices / requested).is_dir():
+            raise RuntimeError(f'DDS interface does not exist: {requested}')
+        return requested
+    candidates = sorted(devices.iterdir(), key=lambda p: (p.name != 'loopback0', p.name))
+    for device in candidates:
+        try:
+            flags = int((device / 'flags').read_text().strip(), 16)
+        except (OSError, ValueError):
+            continue
+        if flags & 0x1 and flags & 0x1000:  # UP and MULTICAST
+            return device.name
+    raise RuntimeError('No UP multicast-capable DDS interface; set PHASEMEND_DDS_INTERFACE')
+
+
 def environment():
     c = config()
     dep = Path(c['dependency_root'])
@@ -31,7 +49,8 @@ def environment():
     env.update(TensorRT_ROOT=str(trt), CUDA_HOME=str(cuda), CUDAToolkit_ROOT=str(cuda),
                LD_LIBRARY_PATH=':'.join(map(str, libs)), HAS_ROS2='0',
                PYTHONDONTWRITEBYTECODE='1', LP_NUM_THREADS='1', OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1',
-               PYTHONPATH=str(ROOT) + ':' + c['vendor'])
+               PYTHONPATH=str(ROOT) + ':' + c['vendor'],
+               PHASEMEND_DDS_INTERFACE=dds_interface())
     system_cpp = Path('/usr/lib/x86_64-linux-gnu/libstdc++.so.6')
     if system_cpp.exists():
         env['LD_PRELOAD'] = str(system_cpp)

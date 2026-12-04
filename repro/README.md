@@ -86,6 +86,8 @@ python3.10 tools/build_controller.py --jobs 2
 PHASEMEND_PYTHON="$SIM_PY" ./takeover/run.sh doctor
 ```
 
+`tools/configure.py` copies the pinned upstream SONIC example motion needed for controller initialization into `takeover/reference/`. The simulator and controller use the same UP multicast-capable DDS interface; the default selection prefers `loopback0` when present. Override it with `PHASEMEND_DDS_INTERFACE=<interface>` if the automatic choice is unsuitable. Confirm available interfaces with `ip -br link`.
+
 ## Offline replay
 
 With the included local reference and preflight report, the simulation-only replay entry point is:
@@ -114,6 +116,8 @@ This does not enable real-robot transport. Preserve the command, generated run f
 5. Repeat successfully from a second clean checkout.
 
 Until all criteria pass, status is: local artifacts packaged and source conversion checked; clean Linux controller build and end-to-end replay unverified.
+
+On 2026-12-04, a local Ubuntu 26.04 WSL replay reached the real controller but aborted after about 12 seconds with 0.155 m root drift against the original 0.15 m guard. A diagnostic 0.25 m guard completed 36 seconds without a fall, but reached 0.220 m drift and had 617 ms median target observation lag. This is not an exact reproduction of the reviewed trial.
 
 ## Privacy
 
